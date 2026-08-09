@@ -1,0 +1,1035 @@
+/* =========================================================
+   READORA — MY SHELF
+   Premium editorial / literary magazine styling
+   ========================================================= */
+
+.shelf-page {
+	position: relative;
+	overflow: hidden;
+}
+
+/* =========================================================
+   HERO
+   ========================================================= */
+
+.shelf-header {
+	position: relative;
+
+	max-width: 1180px;
+
+	margin: 0 auto;
+
+	padding: 125px 0 82px;
+}
+
+.shelf-kicker {
+	display: flex;
+	align-items: center;
+
+	gap: 34px;
+
+	margin-bottom: 24px;
+
+	color: #742238;
+
+	font-size: 11px;
+	font-weight: 700;
+
+	letter-spacing: 3.5px;
+
+	text-transform: uppercase;
+}
+
+.shelf-kicker span:first-child {
+	color: #b7832f;
+
+	font-size: 13px;
+
+	letter-spacing: 2px;
+}
+
+.shelf-header h1 {
+	max-width: 980px;
+
+	margin: 0;
+
+	color: #251b19;
+
+	font-family: "Playfair Display", serif;
+
+	font-size: clamp(64px, 7vw, 108px);
+
+	font-weight: 500;
+
+	line-height: 0.91;
+
+	letter-spacing: -5px;
+}
+
+.shelf-header h1 em {
+	color: #742238;
+
+	font-weight: 500;
+}
+
+.shelf-intro {
+	max-width: 620px;
+
+	margin: 38px 0 0;
+
+	color: #716a63;
+
+	font-size: 17px;
+
+	line-height: 1.8;
+}
+
+.shelf-rule {
+	display: flex;
+
+	justify-content: space-between;
+	align-items: center;
+
+	margin-top: 66px;
+
+	padding-top: 18px;
+
+	border-top: 1px solid rgba(130, 96, 56, 0.28);
+
+	color: #a4772d;
+
+	font-size: 9px;
+
+	font-weight: 700;
+
+	letter-spacing: 3px;
+}
+
+.shelf-rule span:last-child {
+	color: #742238;
+}
+
+/* =========================================================
+   COLLECTION SUMMARY
+   ========================================================= */
+
+.shelf-summary {
+	position: relative;
+
+	display: grid;
+
+	grid-template-columns: 180px 1fr auto;
+
+	align-items: center;
+
+	gap: 48px;
+
+	max-width: 1180px;
+
+	margin: 0 auto 52px;
+
+	padding: 25px 0;
+
+	border-top: 1px solid rgba(130, 96, 56, 0.18);
+
+	border-bottom: 1px solid rgba(130, 96, 56, 0.18);
+}
+
+.shelf-summary > div {
+	display: flex;
+
+	align-items: center;
+
+	gap: 13px;
+}
+
+.summary-number {
+	color: #742238;
+
+	font-family: "Playfair Display", serif;
+
+	font-size: 42px;
+
+	line-height: 1;
+}
+
+.summary-label {
+	color: #a4772d;
+
+	font-size: 8px;
+
+	font-weight: 700;
+
+	letter-spacing: 2.5px;
+
+	line-height: 1.5;
+}
+
+.shelf-summary p {
+	margin: 0;
+
+	color: #756d65;
+
+	font-size: 13px;
+
+	letter-spacing: 0.2px;
+}
+
+.shelf-add-link {
+	color: #742238;
+
+	font-size: 11px;
+
+	font-weight: 700;
+
+	letter-spacing: 2px;
+
+	text-transform: uppercase;
+
+	text-decoration: none;
+
+	white-space: nowrap;
+}
+
+.shelf-add-link span {
+	margin-left: 10px;
+
+	color: #b7832f;
+
+	font-size: 16px;
+}
+
+/* =========================================================
+   BOOK GRID
+   ========================================================= */
+
+.book-grid {
+	display: grid;
+
+	max-width: 1180px;
+
+	margin: 0 auto;
+
+	padding-bottom: 125px;
+
+	grid-template-columns: repeat(3, 1fr);
+	gap: 42px;
+	align-items: start;
+}
+
+/* =========================================================
+   BOOK CARD
+   ========================================================= */
+
+.book-card {
+	position: relative;
+
+	overflow: hidden;
+
+	background: #f4eee3;
+
+	border: 1px solid rgba(116, 34, 56, 0.18);
+
+	box-shadow: 0 18px 50px rgba(50, 29, 22, 0.08);
+
+	transition:
+		transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1),
+		box-shadow 0.45s ease;
+}
+
+.book-card:hover {
+	transform: translateY(-8px);
+
+	box-shadow: 0 28px 70px rgba(50, 29, 22, 0.15);
+}
+
+/* =========================================================
+   CARD TOP BAR
+   ========================================================= */
+
+.book-card-topline {
+	display: flex;
+
+	justify-content: space-between;
+
+	padding: 14px 18px;
+
+	color: #a4772d;
+
+	background: #742238;
+
+	font-size: 8px;
+
+	font-weight: 700;
+
+	letter-spacing: 2.8px;
+}
+
+.book-card-topline span:first-child {
+	color: #e0b967;
+}
+
+/* =========================================================
+   BOOK COVER
+   ========================================================= */
+
+.book-cover-wrap {
+	position: relative;
+
+	padding: 25px 25px 0;
+
+	background:
+		linear-gradient(135deg, rgba(116, 34, 56, 0.07), transparent 45%), #e8dfd0;
+}
+
+.book-cover-frame {
+	position: relative;
+
+	overflow: hidden;
+
+	background: #d8cebf;
+
+	aspect-ratio: 2 / 3.15;
+
+	box-shadow: 0 18px 32px rgba(45, 27, 22, 0.17);
+}
+
+.book-cover-frame::after {
+	content: "";
+
+	position: absolute;
+
+	inset: 0;
+
+	pointer-events: none;
+
+	border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.book-cover-frame img {
+	display: block;
+
+	width: 100%;
+	height: 100%;
+
+	object-fit: cover;
+
+	object-position: center;
+
+	transition: transform 0.65s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.book-card:hover .book-cover-frame img {
+	transform: scale(1.025);
+}
+
+/* =========================================================
+   BOOK INFORMATION
+   ========================================================= */
+
+.book-info {
+	padding: 27px 25px 24px;
+
+	background: #f4eee3;
+}
+
+.book-title-row {
+	display: flex;
+
+	justify-content: space-between;
+
+	align-items: flex-start;
+
+	gap: 22px;
+}
+
+.book-label {
+	margin: 0 0 10px;
+
+	color: #a4772d !important;
+
+	font-size: 8px !important;
+
+	font-weight: 700;
+
+	letter-spacing: 2.7px;
+
+	text-transform: uppercase;
+}
+
+.book-info h2 {
+	max-width: 350px;
+
+	margin: 0;
+
+	color: #251b19;
+
+	font-family: "Playfair Display", serif;
+
+	font-size: 29px;
+
+	font-weight: 500;
+
+	line-height: 1.05;
+
+	letter-spacing: -1px;
+}
+
+.book-author {
+	margin: 8px 0 0 !important;
+
+	color: #742238 !important;
+
+	font-size: 12px !important;
+
+	letter-spacing: 0.4px;
+}
+
+/* =========================================================
+   RATING
+   ========================================================= */
+
+.book-rating {
+	flex: 0 0 auto;
+
+	text-align: right;
+}
+
+.book-rating span {
+	display: block;
+
+	margin-bottom: 5px;
+
+	color: #a4772d;
+
+	font-size: 7px;
+
+	font-weight: 700;
+
+	letter-spacing: 2px;
+}
+
+.book-rating strong {
+	color: #742238;
+
+	font-family: "Playfair Display", serif;
+
+	font-size: 25px;
+
+	font-weight: 500;
+}
+
+.book-rating small {
+	color: #9a9085;
+
+	font-family: inherit;
+
+	font-size: 13px;
+}
+
+/* =========================================================
+   META INFORMATION
+   ========================================================= */
+
+.book-meta {
+	display: grid;
+
+	grid-template-columns: 1fr 1fr;
+
+	gap: 18px;
+
+	margin-top: 25px;
+
+	padding: 16px 0;
+
+	border-top: 1px solid rgba(116, 34, 56, 0.15);
+
+	border-bottom: 1px solid rgba(116, 34, 56, 0.15);
+}
+
+.book-meta p {
+	display: flex;
+
+	flex-direction: column;
+
+	gap: 5px;
+
+	margin: 0 !important;
+}
+
+.book-meta span {
+	color: #a4772d;
+
+	font-size: 7px;
+
+	font-weight: 700;
+
+	letter-spacing: 1.8px;
+
+	text-transform: uppercase;
+}
+
+.book-meta strong {
+	color: #5e5751;
+
+	font-size: 11px;
+
+	font-weight: 500;
+}
+
+/* Premium date styling */
+.book-meta p:last-child {
+    text-align: right;
+}
+.book-meta p:last-child strong {
+	margin-left: 0;
+    padding-left: 0;
+    display: block;
+    margin-top: 8px;
+	text-align: right;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    color: #6f2033;
+}
+
+.book-info {
+    min-height: 270px;
+    display: flex;
+    flex-direction: column;
+}
+
+.book-info h2 {
+    min-height: 64px;
+    margin-bottom: 10px;
+}
+
+.book-info .book-author {
+    min-height: 28px;
+}
+
+/* Premium date styling */
+.book-meta p:last-child strong {
+    display: block;
+    margin-top: 8px;
+
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+
+    color: #6f2033;
+}
+/* =========================================================
+   ACTIONS
+   ========================================================= */
+
+.book-actions {
+	display: flex;
+
+	justify-content: space-between;
+
+	align-items: center;
+
+	gap: 15px;
+
+	margin-top: 20px;
+}
+
+.book-actions a,
+.book-actions button {
+	color: #742238;
+
+	font-size: 9px;
+
+	font-weight: 700;
+
+	letter-spacing: 2px;
+
+	text-decoration: none;
+
+	text-transform: uppercase;
+}
+
+.book-actions a {
+	padding-bottom: 5px;
+
+	border-bottom: 1px solid rgba(116, 34, 56, 0.55);
+}
+
+.book-actions a span {
+	margin-left: 8px;
+
+	color: #b7832f;
+
+	font-size: 14px;
+}
+
+.book-actions form {
+	margin: 0;
+}
+
+.book-actions button {
+	padding: 0 0 5px;
+
+	border: 0;
+
+	border-bottom: 1px solid rgba(116, 34, 56, 0.25);
+
+	background: none;
+
+	cursor: pointer;
+
+	opacity: 0.65;
+}
+
+.book-actions button:hover {
+	opacity: 1;
+}
+
+/* =========================================================
+   EMPTY SHELF
+   ========================================================= */
+
+.empty-shelf {
+	max-width: 1180px;
+
+	margin: 0 auto 125px;
+
+	padding: 105px 40px 115px;
+
+	border: 1px solid rgba(116, 34, 56, 0.2);
+
+	background:
+		linear-gradient(135deg, rgba(116, 34, 56, 0.035), transparent 50%), #f4eee3;
+
+	text-align: center;
+
+	box-shadow: 0 22px 65px rgba(50, 29, 22, 0.07);
+}
+
+.empty-number {
+	display: block;
+
+	margin-bottom: 18px;
+
+	color: #b7832f;
+
+	font-size: 11px;
+
+	font-weight: 700;
+
+	letter-spacing: 3px;
+}
+
+.empty-kicker {
+	margin: 0 0 18px;
+
+	color: #742238;
+
+	font-size: 9px;
+
+	font-weight: 700;
+
+	letter-spacing: 3px;
+}
+
+.empty-shelf h2 {
+	margin: 0;
+
+	color: #251b19;
+
+	font-family: "Playfair Display", serif;
+
+	font-size: clamp(48px, 6vw, 76px);
+
+	font-weight: 500;
+
+	line-height: 0.95;
+
+	letter-spacing: -3px;
+}
+
+.empty-shelf h2 em {
+	color: #742238;
+
+	font-weight: 500;
+}
+
+.empty-copy {
+	max-width: 470px;
+
+	margin: 30px auto 0;
+
+	color: #756d65;
+
+	font-size: 15px;
+
+	line-height: 1.8;
+}
+
+.empty-shelf > a {
+	display: inline-block;
+
+	margin-top: 35px;
+
+	padding-bottom: 8px;
+
+	border-bottom: 1px solid #b7832f;
+
+	color: #742238;
+
+	font-size: 10px;
+
+	font-weight: 700;
+
+	letter-spacing: 2.3px;
+
+	text-decoration: none;
+
+	text-transform: uppercase;
+}
+
+.empty-shelf > a span {
+	margin-left: 10px;
+
+	color: #b7832f;
+
+	font-size: 15px;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 1000px) {
+	.shelf-header,
+	.shelf-summary,
+	.book-grid,
+	.empty-shelf {
+		max-width: calc(100% - 80px);
+	}
+
+	.shelf-header {
+		padding-top: 90px;
+	}
+
+	.shelf-header h1 {
+		font-size: clamp(58px, 9vw, 86px);
+	}
+
+	.book-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+	}
+
+	.shelf-summary {
+		grid-template-columns: 160px 1fr;
+	}
+
+	.shelf-add-link {
+		grid-column: 2;
+	}
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 680px) {
+	.shelf-header,
+	.shelf-summary,
+	.book-grid,
+	.empty-shelf {
+		max-width: calc(100% - 38px);
+	}
+
+	.shelf-header {
+		padding: 72px 0 55px;
+	}
+
+	.shelf-kicker {
+		gap: 16px;
+
+		font-size: 8px;
+
+		letter-spacing: 2.3px;
+	}
+
+	.shelf-header h1 {
+		font-size: clamp(52px, 15vw, 72px);
+
+		letter-spacing: -3px;
+	}
+
+	.shelf-intro {
+		margin-top: 25px;
+
+		font-size: 14px;
+	}
+
+	.shelf-rule {
+		margin-top: 42px;
+
+		font-size: 7px;
+
+		letter-spacing: 2px;
+	}
+
+	.shelf-summary {
+		grid-template-columns: 1fr auto;
+
+		display: flex;
+		flex-direction: column;
+		gap: 22px;
+		align-items: flex-start;
+
+		margin-bottom: 30px;
+	}
+
+	.shelf-summary p {
+		display: none;
+	}
+
+	.shelf-add-link {
+		grid-column: auto;
+	}
+
+	.book-grid {
+		grid-template-columns: 1fr;
+
+		gap: 28px;
+
+		padding-bottom: 75px;
+	}
+
+	.book-info h2 {
+		font-size: 27px;
+	}
+
+	.empty-shelf {
+		padding: 75px 22px 85px;
+
+		margin-bottom: 75px;
+	}
+	.add-another-book {
+		white-space: nowrap;
+	}
+}
+
+
+
+.book-cover-frame a {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.book-cover-frame a img {
+    cursor: pointer;
+}
+
+/* =========================================================
+   PREMIUM SHELF CONTROLS — FINAL
+   ========================================================= */
+
+.shelf-summary-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 38px;
+    min-width: 0;
+}
+
+.shelf-controls {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin: 0;
+}
+
+.shelf-controls label {
+    color: #a4772d;
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+.shelf-sort {
+    width: 165px;
+    min-width: 165px;
+    height: 40px;
+
+    padding: 0 34px 0 14px;
+
+    border: 1px solid rgba(116, 34, 56, 0.25);
+    border-radius: 0;
+
+    background: #f4eee3;
+    color: #742238;
+
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+
+    cursor: pointer;
+    outline: none;
+}
+
+.shelf-sort:hover,
+.shelf-sort:focus {
+    border-color: #b7832f;
+}
+
+.shelf-add-link {
+    display: inline-flex;
+    align-items: center;
+
+    margin: 0;
+    white-space: nowrap;
+
+    color: #742238;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+.shelf-add-link span {
+    margin-left: 9px;
+    color: #b7832f;
+    font-size: 15px;
+}
+@media (max-width: 680px) {
+
+    .shelf-summary-actions {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+    }
+
+    .shelf-controls {
+        width: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+
+    .shelf-sort {
+        flex: 1;
+        width: auto;
+        min-width: 0;
+    }
+
+    .shelf-add-link {
+        align-self: flex-start;
+    }
+}
+/* =========================================================
+   TABLET — KEEP SUMMARY COMPACT
+   ========================================================= */
+
+@media (max-width: 1000px) and (min-width: 681px) {
+
+    .shelf-summary {
+        display: flex;
+        align-items: center;
+        gap: 24px;
+        margin-bottom: 40px;
+    }
+
+    .shelf-summary > div {
+        flex: 0 0 145px;
+    }
+
+    .shelf-summary > p {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .shelf-summary-actions {
+        flex: 0 0 auto;
+        display: flex;
+        align-items: center;
+        gap: 18px;
+        white-space: nowrap;
+    }
+
+    .shelf-controls {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .shelf-sort {
+        width: 135px;
+        min-width: 135px;
+        height: 38px;
+    }
+
+    .shelf-add-link {
+        font-size: 9px;
+        letter-spacing: 1.6px;
+    }
+}
+
+@media (max-width: 1000px) and (min-width: 681px) {
+
+    .shelf-summary {
+        display: grid;
+        grid-template-columns: 135px minmax(180px, 1fr) 270px;
+        align-items: center;
+        column-gap: 20px;
+        padding: 25px 0;
+    }
+
+    .shelf-summary p {
+        margin: 0;
+        max-width: 220px;
+        line-height: 1.5;
+    }
+
+    .shelf-summary-actions {
+        display: flex;
+        align-items: center;
+        justify-content: flex-end;
+        gap: 14px;
+        white-space: nowrap;
+    }
+
+    .shelf-controls {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-shrink: 0;
+    }
+
+    .shelf-controls label {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+    }
+
+    .shelf-sort {
+        width: 120px;
+        min-width: 120px;
+        height: 38px;
+        padding: 0 24px 0 10px;
+        font-size: 8px;
+    }
+
+    .shelf-add-link {
+        font-size: 8px;
+        letter-spacing: 1.2px;
+        flex-shrink: 0;
+    }
+}

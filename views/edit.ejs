@@ -1,0 +1,150 @@
+<%- include("partials/header.ejs") %>
+
+<main class="edit-page">
+
+    <section class="edit-intro">
+        <div class="edit-kicker">
+            <span>02</span>
+            <span>YOUR READING JOURNAL</span>
+        </div>
+
+        <h1>
+            Refine the story.
+            <em>Keep what mattered.</em>
+        </h1>
+
+        <p>
+            Revisit the details, change what you need,
+            and keep your reading memories exactly as you remember them.
+        </p>
+    </section>
+
+
+    <section class="edit-card">
+
+        <div class="edit-card-top">
+            <div>
+                <span class="small-label">EDITING AN ENTRY</span>
+                <h2>Make it yours.</h2>
+            </div>
+
+            <span class="entry-number">
+                <%= String(id).padStart(2, '0') %>
+            </span>
+        </div>
+
+
+        <form action="/edit-book/<%=id%>" method="POST">
+
+            <div class="form-grid">
+
+                <div class="field">
+                    <label for="title">BOOK TITLE</label>
+
+                    <input
+                        id="title"
+                        type="text"
+                        name="title"
+                        value="<%= book.title %>"
+                        placeholder="The name of the book"
+                        required
+                    />
+                </div>
+
+
+                <div class="field">
+                    <label for="author">AUTHOR</label>
+
+                    <input
+                        id="author"
+                        type="text"
+                        name="author"
+                        value="<%= book.author %>"
+                        placeholder="Who wrote it?"
+                        required
+                    />
+                </div>
+
+
+                <div class="field rating-field">
+                    <label for="rating">YOUR RATING</label>
+
+                    <div class="rating-input">
+                        <input
+                            id="rating"
+                            type="number"
+                            name="rating"
+                            min="1"
+                            max="5"
+                            value="<%= book.rating %>"
+                            required
+                        />
+
+                        <span class="rating-scale">/ 5</span>
+                    </div>
+                </div>
+
+
+                <div class="field">
+                    <label for="dateRead">DATE FINISHED</label>
+
+                    <input
+                        id="dateRead"
+                        type="date"
+                        name="dateRead"
+                        value="<%= book.book_date.toISOString().split('T')[0] %>"
+                        required
+                    />
+                </div>
+
+            </div>
+
+
+            <div class="notes-field">
+                <div class="notes-heading">
+                    <label for="notes">WHAT STAYED WITH YOU?</label>
+                    <span>YOUR WORDS · YOUR RECORD</span>
+                </div>
+
+                <textarea
+                    id="notes"
+                    name="notes"
+                    rows="8"
+                    required
+                    placeholder="Write the thoughts, ideas, lines or feelings you want to remember..."
+                ><%= book.notes %></textarea>
+            </div>
+
+
+            <div class="form-bottom">
+
+                <div class="form-note">
+                    <span>READ.</span>
+                    <span>REFLECT.</span>
+                    <span>REMEMBER.</span>
+                </div>
+
+                <button type="submit">
+                    <span>UPDATE ENTRY</span>
+                    <span class="arrow">↗</span>
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+
+    <div class="edit-quote">
+        <span>“</span>
+        <p>
+            Some pages deserve to be revisited.
+            Some thoughts deserve to stay.
+        </p>
+        <small>— READORA</small>
+    </div>
+
+</main>
+
+<%- include("partials/footer.ejs") %>

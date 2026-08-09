@@ -1,0 +1,181 @@
+<%- include("partials/header.ejs") %>
+
+<%
+    const readDate = book.book_date
+        ? new Date(book.book_date).toLocaleDateString('en-GB', {
+            day: '2-digit',
+            month: 'short',
+            year: 'numeric'
+        }).toUpperCase()
+        : '—';
+%>
+
+<main class="book-detail-page">
+
+    <!-- TOP INTRO -->
+    <section class="detail-hero">
+
+        <div class="detail-kicker">
+            <span>01</span>
+            <span>A BOOK WORTH REMEMBERING</span>
+        </div>
+
+        <div class="detail-hero-grid">
+
+            <div class="detail-title-area">
+
+                <p class="detail-eyebrow">
+                    YOUR READING JOURNAL
+                </p>
+
+                <h1>
+                    <%= book.title %>
+                </h1>
+
+                <p class="detail-author">
+                    <%= book.author %>
+                </p>
+
+                <div class="detail-rating">
+                    <span>YOUR RATING</span>
+
+                    <strong>
+                        <%= book.rating %>
+                        <small>/5</small>
+                    </strong>
+                </div>
+
+            </div>
+
+
+            <!-- COVER -->
+            <div class="detail-cover-column">
+
+                <div class="detail-cover-label">
+                    <span>READORA</span>
+                    <span>BOOK <%= String(book.id).padStart(2, "0") %></span>
+                </div>
+
+                <div class="detail-cover">
+
+                    <img
+                        src="<%= coverAPI %>/<%= book.cover_id %>-L.jpg"
+                        alt="<%= book.title %> cover"
+                    >
+
+                </div>
+
+                <p class="cover-caption">
+                    A book you've read.<br>
+                    A thought you've kept.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- BOOK META -->
+    <section class="detail-meta">
+
+        <div class="detail-meta-item">
+            <span>PUBLISHED</span>
+            <strong><%= book.publish_year || '—' %></strong>
+        </div>
+
+        <div class="detail-meta-item">
+            <span>READ ON</span>
+            <strong><%= readDate %></strong>
+        </div>
+
+        <div class="detail-meta-item">
+            <span>AUTHOR</span>
+            <strong><%= book.author %></strong>
+        </div>
+
+        <div class="detail-meta-item">
+            <span>RATING</span>
+            <strong><%= book.rating %><small> / 5</small></strong>
+        </div>
+
+    </section>
+
+
+    <!-- NOTES -->
+    <section class="detail-notes">
+
+        <div class="notes-side">
+            <span>02</span>
+
+            <p>
+                WHAT<br>
+                STAYED<br>
+                WITH YOU
+            </p>
+        </div>
+
+
+        <div class="notes-content">
+
+            <div class="notes-heading">
+
+                <p>YOUR THOUGHTS</p>
+
+                <h2>
+                    What stayed<br>
+                    <em>with me.</em>
+                </h2>
+
+            </div>
+
+
+            <div class="notes-paper">
+
+                <div class="notes-paper-top">
+                    <span>READ · REFLECT · REMEMBER</span>
+                    <span>READORA JOURNAL</span>
+                </div>
+
+                <div class="notes-text">
+                    <%= book.notes || book.note || 'No notes were written for this book.' %>
+                </div>
+
+                <div class="notes-paper-bottom">
+                    <span>YOUR WORDS · YOUR RECORD</span>
+                    <span>02 / 02</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- NAVIGATION -->
+    <section class="detail-navigation">
+
+        <a href="/my-shelf" class="detail-back">
+            <span>←</span>
+            BACK TO SHELF
+        </a>
+
+        <div class="detail-nav-center">
+            READORA
+        </div>
+
+        <a
+            href="/edit-page/<%= book.id %>"
+            class="detail-edit"
+        >
+            EDIT ENTRY
+            <span>↗</span>
+        </a>
+
+    </section>
+
+</main>
+
+<%- include("partials/footer.ejs") %>

@@ -1,0 +1,275 @@
+<%- include("partials/header.ejs") %>
+
+
+<main class="shelf-page">
+
+    <!-- HERO -->
+    <section class="shelf-header">
+
+        <div class="shelf-kicker">
+            <span>01</span>
+            <span>YOUR PERSONAL READING JOURNAL</span>
+        </div>
+
+        <h1>
+            Books worth<br>
+            <em>remembering.</em>
+        </h1>
+
+        <p class="shelf-intro">
+            Every book you've read, remembered and added to Readora -
+            a collection of stories, thoughts and pages worth keeping.
+        </p>
+
+        <div class="shelf-rule">
+            <span>READ · REFLECT · REMEMBER</span>
+            <span>YOUR SHELF</span>
+        </div>
+
+    </section>
+
+
+    <% if (locals.books && books.length > 0) { %>
+
+        <!-- COLLECTION SUMMARY -->
+        <section class="shelf-summary">
+
+            <div>
+                <span class="summary-number">
+                    <%= books.length.toString().padStart(2, "0") %>
+                </span>
+
+                <span class="summary-label">
+                    BOOKS<br>
+                    COLLECTED
+                </span>
+            </div>
+
+            <p>
+                A quiet record of the books that stayed with you.
+            </p>
+
+ <div class="shelf-summary-actions">
+
+    <form
+        action="/my-shelf"
+        method="GET"
+        class="shelf-controls"
+    >
+
+        <label for="sortBooks">SORT BY</label>
+
+        <select
+            id="sortBooks"
+            name="sort"
+            class="shelf-sort"
+            onchange="this.form.submit()"
+        >
+
+            <option value="newest" <%= currentSort === "newest" ? "selected" : "" %>>
+                Newest read
+            </option>
+
+            <option value="oldest" <%= currentSort === "oldest" ? "selected" : "" %>>
+                Oldest read
+            </option>
+
+            <option value="highest" <%= currentSort === "highest" ? "selected" : "" %>>
+                Highest rated
+            </option>
+
+            <option value="lowest" <%= currentSort === "lowest" ? "selected" : "" %>>
+                Lowest rated
+            </option>
+
+            <option value="az" <%= currentSort === "az" ? "selected" : "" %>>
+                Title A–Z
+            </option>
+
+            <option value="za" <%= currentSort === "za" ? "selected" : "" %>>
+                Title Z–A
+            </option>
+
+        </select>
+
+    </form>
+
+
+    <a href="/add-book-page" class="shelf-add-link">
+        Add another book <span>↗</span>
+    </a>
+
+</div>
+
+        </section>
+
+
+        <!-- BOOK COLLECTION -->
+        <section class="book-grid">
+
+            <% for (let i = 0; i < books.length; i++) { %>
+
+                <article class="book-card">
+
+                    <div class="book-card-topline">
+                        <span>
+                            <%= String(i + 1).padStart(2, "0") %>
+                        </span>
+
+                        <span>
+                            READORA
+                        </span>
+                    </div>
+
+
+                    <!-- COVER -->
+                    <div class="book-cover-wrap">
+
+                            <div class="book-cover-frame">
+
+                                <a href="/book-detail/<%= books[i].id %>">
+
+                                    <img
+                                        src="<%= coverAPI %>/<%= books[i].cover_id %>-M.jpg"
+                                        alt="<%= books[i].title %> cover"
+                                    >
+
+                                </a>
+
+                            </div>
+
+                    </div>
+
+
+                    <!-- BOOK INFORMATION -->
+                    <div class="book-info">
+
+                        <div class="book-title-row">
+
+                            <div>
+
+                                <p class="book-label">
+                                    BOOK ENTRY
+                                </p>
+
+                                <h2>
+                                    <%= books[i].title %>
+                                </h2>
+
+                                <p class="book-author">
+                                    <%= books[i].author %>
+                                </p>
+
+                            </div>
+
+
+                            <div class="book-rating">
+
+                                <span>
+                                    RATING
+                                </span>
+
+                                <strong>
+                                    <%= books[i].rating %>
+                                    <small>/5</small>
+                                </strong>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- META -->
+                        <div class="book-meta">
+
+                            <p>
+                                <span>Published</span>
+                                <strong>
+                                    <%= books[i].publish_year %>
+                                </strong>
+                            </p>
+
+                            <p>
+                                <span>Read on</span>
+                                <strong>
+                                <%
+                                    const readDate = new Date(books[i].book_date);
+                                    const formattedDate = readDate.toLocaleDateString('en-GB', {
+                                        day: '2-digit',
+                                        month: 'short',
+                                        year: 'numeric'
+                                    }).toUpperCase();
+                                %>
+                                <%= formattedDate %>
+                                </strong>
+                            </p>
+
+                        </div>
+
+
+                        <!-- ACTIONS -->
+                        <div class="book-actions">
+
+                            <a href="/edit-page/<%= books[i].id %>">
+                                Edit entry <span>↗</span>
+                            </a>
+
+                            <form
+                                action="/delete-book/<%= books[i].id %>"
+                                method="POST"
+                            >
+
+                                <button type="submit">
+                                    Delete
+                                </button>
+
+                            </form>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            <% } %>
+
+        </section>
+
+
+    <% } else { %>
+
+
+        <!-- EMPTY SHELF -->
+        <section class="empty-shelf">
+
+            <span class="empty-number">
+                01
+            </span>
+
+            <p class="empty-kicker">
+                YOUR SHELF AWAITS
+            </p>
+
+            <h2>
+                Nothing here yet.<br>
+                <em>Let's change that.</em>
+            </h2>
+
+            <p class="empty-copy">
+                Add your first book and begin building a collection
+                of stories worth remembering.
+            </p>
+
+            <a href="/add-book-page">
+                Add your first book <span>↗</span>
+            </a>
+
+        </section>
+
+
+    <% } %>
+
+</main>
+
+
+<%- include("partials/footer.ejs") %>

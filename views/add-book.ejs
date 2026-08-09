@@ -1,0 +1,149 @@
+<%- include("partials/header.ejs") %>
+
+<main class="add-book-page">
+
+    <section class="add-book-intro">
+
+        <div class="add-book-kicker">
+            <span>01</span>
+            <span>A NEW CHAPTER</span>
+        </div>
+
+        <div class="add-book-heading">
+            <h1>
+                Add a book.
+                <em>Keep what stayed.</em>
+            </h1>
+
+            <p>
+                Record the books you've read, the thoughts they left behind,
+                and the moments worth remembering.
+            </p>
+        </div>
+
+        <div class="add-book-mark">
+            <span></span>
+            <span>READORA</span>
+            <span></span>
+        </div>
+
+    </section>
+
+
+    <section class="add-book-form-section">
+
+        <div class="form-side-note">
+            <span>YOUR READING</span>
+            <strong>JOURNAL</strong>
+        </div>
+
+        <form action="/add-book" method="POST" class="book-form">
+
+            <div class="form-header">
+                <div>
+                    <span class="form-eyebrow">BOOK ENTRY</span>
+                    <h2>A book worth remembering.</h2>
+                </div>
+
+                <span class="form-number">01 / 01</span>
+            </div>
+
+
+            <div class="form-fields">
+
+                <div class="field field-large">
+                    <label for="book-title">Book title</label>
+                    <input
+                        id="book-title"
+                        type="text"
+                        name="title"
+                        placeholder="The name of the book"
+                        required
+                    />
+                </div>
+
+
+                <div class="field field-large">
+                    <label for="author-name">Author</label>
+                    <input
+                        id="author-name"
+                        type="text"
+                        name="author"
+                        placeholder="Who wrote it?"
+                        required
+                    />
+                </div>
+
+
+                <div class="field">
+                    <label for="book-rating">Your rating</label>
+
+                    <div class="rating-input">
+                        <input
+                            id="book-rating"
+                            type="number"
+                            name="rating"
+                            min="1"
+                            max="5"
+                            placeholder="5"
+                            required
+                        />
+                        <span>/ 5</span>
+                    </div>
+                </div>
+
+
+                <div class="field">
+                    <label for="date-read">Date finished</label>
+
+                    <div class="date-input">
+                        <input
+                            id="date-read"
+                            type="date"
+                            name="dateRead"
+                            required
+                        />
+                    </div>
+                </div>
+
+
+                <div class="field notes-field">
+                    <label for="book-notes">What stayed with you?</label>
+
+                    <textarea
+                        id="book-notes"
+                        name="notes"
+                        rows="8"
+                        placeholder="Write the thoughts, ideas, lines or feelings you want to remember..."
+                        required
+                    ></textarea>
+
+                    <span class="notes-caption">
+                        Your thoughts · your words · your record
+                    </span>
+                </div>
+
+            </div>
+
+
+            <div class="form-footer">
+
+                <p>
+                    <span>KEEP THE THOUGHT.</span>
+                    <span>KEEP THE BOOK.</span>
+                </p>
+
+                <button type="submit">
+                    <span>ADD TO YOUR SHELF</span>
+                    <strong>↗</strong>
+                </button>
+
+            </div>
+
+        </form>
+
+    </section>
+
+</main>
+
+<%- include("partials/footer.ejs") %>

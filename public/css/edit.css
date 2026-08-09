@@ -1,0 +1,534 @@
+/* =========================================================
+   READORA — EDIT PAGE
+   Premium editorial / wine edition
+   ========================================================= */
+
+.edit-page {
+    width: min(1180px, calc(100% - 80px));
+    margin: 0 auto;
+    padding: 110px 0 120px;
+}
+
+
+/* ---------------------------------------------------------
+   INTRO
+   --------------------------------------------------------- */
+
+.edit-intro {
+    max-width: 1000px;
+    margin-bottom: 75px;
+}
+
+.edit-kicker {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+    margin-bottom: 28px;
+
+    color: #7b1833;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.edit-kicker span:first-child {
+    color: #b88632;
+    letter-spacing: 2px;
+}
+
+.edit-intro h1 {
+    margin: 0;
+
+    color: #24191a;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(58px, 7vw, 105px);
+    font-weight: 400;
+    line-height: 0.94;
+    letter-spacing: -4px;
+}
+
+.edit-intro h1 em {
+    display: block;
+
+    color: #7b1833;
+    font-weight: 400;
+    font-style: italic;
+}
+
+.edit-intro > p {
+    max-width: 650px;
+    margin: 38px 0 0;
+
+    color: #756c66;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* ---------------------------------------------------------
+   MAIN WINE CARD
+   --------------------------------------------------------- */
+
+.edit-card {
+    position: relative;
+
+    padding: 58px;
+    background: #701d34;
+
+    box-shadow:
+        0 28px 70px rgba(70, 25, 35, 0.16),
+        0 8px 25px rgba(70, 25, 35, 0.08);
+}
+
+.edit-card::before {
+    content: "";
+    position: absolute;
+
+    inset: 16px;
+
+    border: 1px solid rgba(202, 157, 75, 0.48);
+
+    pointer-events: none;
+}
+
+.edit-card::after {
+    content: "";
+    position: absolute;
+
+    inset: 21px;
+
+    border: 1px solid rgba(255, 245, 225, 0.08);
+
+    pointer-events: none;
+}
+
+
+/* ---------------------------------------------------------
+   CARD HEADER
+   --------------------------------------------------------- */
+
+.edit-card-top {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    padding: 5px 8px 38px;
+
+    border-bottom: 1px solid rgba(218, 176, 95, 0.42);
+}
+
+.small-label {
+    display: block;
+    margin-bottom: 13px;
+
+    color: #d3a94e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.edit-card-top h2 {
+    margin: 0;
+
+    color: #f7f0e4;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(35px, 4vw, 55px);
+    font-weight: 400;
+    line-height: 1;
+    letter-spacing: -1.5px;
+}
+
+.entry-number {
+    color: #d3a94e;
+
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+
+/* ---------------------------------------------------------
+   FORM
+   --------------------------------------------------------- */
+
+.edit-card form {
+    position: relative;
+    z-index: 1;
+
+    padding: 40px 8px 5px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.field label,
+.notes-heading label {
+    display: block;
+    margin-bottom: 11px;
+
+    color: #d8b35e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.edit-page input,
+.edit-page textarea {
+    box-sizing: border-box;
+    width: 100%;
+
+    border: 1px solid rgba(244, 226, 198, 0.28);
+    border-radius: 0;
+
+    background: rgba(255, 246, 232, 0.105);
+
+    color: #f8efe2;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.edit-page input {
+    height: 68px;
+    padding: 0 20px;
+}
+
+.edit-page textarea {
+    min-height: 245px;
+    padding: 20px;
+
+    line-height: 1.75;
+    resize: vertical;
+}
+
+.edit-page input::placeholder,
+.edit-page textarea::placeholder {
+    color: rgba(248, 239, 226, 0.52);
+}
+
+.edit-page input:focus,
+.edit-page textarea:focus {
+    border-color: #d3a94e;
+    background: rgba(255, 246, 232, 0.15);
+
+    box-shadow:
+        0 0 0 3px rgba(211, 169, 78, 0.08);
+}
+
+
+/* ---------------------------------------------------------
+   DATE INPUT
+   --------------------------------------------------------- */
+
+.edit-page input[type="date"] {
+    color-scheme: dark;
+    color: #f8efe2;
+}
+
+.edit-page input[type="date"]::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+    opacity: 0.85;
+    filter: sepia(1) saturate(0.8);
+}
+
+
+/* ---------------------------------------------------------
+   RATING
+   --------------------------------------------------------- */
+
+.rating-input {
+    position: relative;
+}
+
+.rating-input input {
+    padding-right: 70px;
+}
+
+.rating-scale {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    color: #d3a94e;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: 18px;
+
+    pointer-events: none;
+}
+
+
+/* ---------------------------------------------------------
+   NOTES
+   --------------------------------------------------------- */
+
+.notes-field {
+    margin-top: 34px;
+}
+
+.notes-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.notes-heading span {
+    color: rgba(248, 239, 226, 0.45);
+    font-size: 9px;
+    letter-spacing: 2.5px;
+}
+
+.notes-field textarea {
+    margin-top: 0;
+}
+
+
+/* ---------------------------------------------------------
+   BOTTOM ACTION
+   --------------------------------------------------------- */
+
+.form-bottom {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    margin-top: 38px;
+    padding-top: 28px;
+
+    border-top: 1px solid rgba(218, 176, 95, 0.42);
+}
+
+.form-note {
+    display: flex;
+    flex-direction: column;
+
+    color: rgba(248, 239, 226, 0.6);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    line-height: 1.5;
+}
+
+.form-note span:first-child {
+    color: #d3a94e;
+}
+
+.edit-page button {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 15px 0;
+
+    border: 0;
+    border-bottom: 1px solid #d3a94e;
+
+    background: transparent;
+
+    color: #f8efe2;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease,
+        gap 0.25s ease,
+        border-color 0.25s ease;
+}
+
+.edit-page button .arrow {
+    color: #d3a94e;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.edit-page button:hover {
+    gap: 34px;
+    color: #d3a94e;
+    border-color: #f1d18a;
+}
+
+
+/* ---------------------------------------------------------
+   QUOTE
+   --------------------------------------------------------- */
+
+.edit-quote {
+    max-width: 650px;
+
+    margin: 105px auto 0;
+
+    text-align: center;
+}
+
+.edit-quote > span {
+    display: block;
+
+    margin-bottom: 15px;
+
+    color: #b88632;
+
+    font-family: Georgia, serif;
+    font-size: 55px;
+    line-height: 0.5;
+}
+
+.edit-quote p {
+    margin: 0;
+
+    color: #281b1c;
+
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(25px, 3vw, 38px);
+    font-style: italic;
+    line-height: 1.25;
+}
+
+.edit-quote small {
+    display: block;
+
+    margin-top: 22px;
+
+    color: #7b1833;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+
+/* ---------------------------------------------------------
+   RESPONSIVE
+   --------------------------------------------------------- */
+
+@media (max-width: 800px) {
+
+    .edit-page {
+        width: min(100% - 36px, 650px);
+        padding: 75px 0 90px;
+    }
+
+    .edit-intro {
+        margin-bottom: 50px;
+    }
+
+    .edit-intro h1 {
+        font-size: clamp(48px, 12vw, 75px);
+        letter-spacing: -2.5px;
+    }
+
+    .edit-intro > p {
+        font-size: 14px;
+    }
+
+    .edit-card {
+        padding: 38px 28px;
+    }
+
+    .edit-card::before {
+        inset: 10px;
+    }
+
+    .edit-card::after {
+        inset: 14px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .edit-card-top {
+        padding-bottom: 30px;
+    }
+
+    .notes-heading {
+        display: block;
+    }
+
+    .notes-heading span {
+        display: block;
+        margin-top: -3px;
+        margin-bottom: 11px;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .edit-page {
+        width: calc(100% - 28px);
+        padding-top: 60px;
+    }
+
+    .edit-kicker {
+        gap: 15px;
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+
+    .edit-intro h1 {
+        font-size: 49px;
+    }
+
+    .edit-card {
+        padding: 32px 22px;
+    }
+
+    .edit-card-top {
+        padding-left: 3px;
+        padding-right: 3px;
+    }
+
+    .edit-card-top h2 {
+        font-size: 35px;
+    }
+
+    .edit-card form {
+        padding-left: 3px;
+        padding-right: 3px;
+    }
+
+    .edit-page input {
+        height: 61px;
+    }
+
+    .edit-page textarea {
+        min-height: 210px;
+    }
+
+    .form-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .edit-page button {
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .edit-quote {
+        margin-top: 75px;
+    }
+}

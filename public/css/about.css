@@ -1,0 +1,463 @@
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-page {
+    width: min(100% - 10vw, 1180px);
+    margin: 0 auto;
+}
+
+
+/* =========================
+   HERO
+========================= */
+
+.about-hero {
+    position: relative;
+    min-height: 82vh;
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    align-items: center;
+    padding: clamp(5rem, 10vw, 9rem) 0;
+    border-top: 1px solid #ded4c2;
+}
+
+.about-mark {
+    align-self: start;
+    padding-top: .45rem;
+    color: #b88b42;
+    font-size: .75rem;
+    letter-spacing: .16em;
+}
+
+.about-intro {
+    max-width: 980px;
+}
+
+.eyebrow,
+.section-label p {
+    margin: 0;
+    color: #6b1f32;
+    font-size: .7rem;
+    font-weight: 600;
+    letter-spacing: .35em;
+    text-transform: uppercase;
+}
+
+.about-hero h1 {
+    max-width: 980px;
+    margin: 1.5rem 0 2.5rem;
+    color: #241b18;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(3.5rem, 7.5vw, 7.4rem);
+    font-weight: 500;
+    line-height: .9;
+    letter-spacing: -.055em;
+}
+
+.about-hero h1 em,
+.about-story h2 em,
+.about-tech h2 em {
+    color: #6b1f32;
+    font-weight: 500;
+}
+
+.about-lead {
+    max-width: 650px;
+    margin: 0;
+    color: #706860;
+    font-size: clamp(1rem, 1.4vw, 1.2rem);
+    line-height: 1.7;
+}
+
+
+/* =========================
+   STORY
+========================= */
+
+.about-story {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 2rem;
+    padding: clamp(5rem, 9vw, 8rem) 0;
+    border-top: 1px solid #ded4c2;
+}
+
+.section-label {
+    display: flex;
+    flex-direction: column;
+    gap: .7rem;
+}
+
+.section-label span {
+    color: #b88b42;
+    font-size: .75rem;
+    letter-spacing: .12em;
+}
+
+.story-content {
+    max-width: 900px;
+}
+
+.about-story h2,
+.about-tech h2 {
+    margin: 0;
+    color: #241b18;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(3rem, 6vw, 6.2rem);
+    font-weight: 500;
+    line-height: .95;
+    letter-spacing: -.05em;
+}
+
+.story-copy {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 3rem;
+    max-width: 800px;
+    margin-top: 3rem;
+}
+
+.story-copy p,
+.feature p,
+.about-tech .tech-content > p {
+    margin: 0;
+    color: #706860;
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* =========================
+   FEATURES
+========================= */
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid #ded4c2;
+    border-bottom: 1px solid #ded4c2;
+}
+
+.feature {
+    min-height: 18rem;
+    padding: clamp(2rem, 4vw, 4rem) clamp(1.5rem, 3vw, 3rem);
+    border-right: 1px solid #ded4c2;
+}
+
+.feature:first-child {
+    padding-left: 0;
+}
+
+.feature:last-child {
+    border-right: 0;
+}
+
+.feature-number {
+    display: block;
+    margin-bottom: 3rem;
+    color: #b88b42;
+    font-size: .7rem;
+    letter-spacing: .18em;
+}
+
+.feature h3 {
+    margin: 0 0 1rem;
+    color: #241b18;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(1.7rem, 2.5vw, 2.4rem);
+    font-weight: 500;
+    line-height: 1;
+}
+
+
+/* =========================
+   QUOTE
+========================= */
+
+.about-quote {
+    position: relative;
+    padding: clamp(6rem, 12vw, 11rem) 2rem;
+    text-align: center;
+}
+
+.quote-mark {
+    display: block;
+    margin-bottom: 1rem;
+    color: #b88b42;
+    font-family: "Playfair Display", serif;
+    font-size: 4rem;
+    line-height: .5;
+}
+
+.about-quote h2 {
+    max-width: 950px;
+    margin: 0 auto 1.5rem;
+    color: #241b18;
+    font-family: "Playfair Display", serif;
+    font-size: clamp(2.5rem, 5vw, 5rem);
+    font-weight: 500;
+    line-height: 1;
+    letter-spacing: -.04em;
+}
+
+.about-quote h2 em {
+    color: #6b1f32;
+    font-weight: 500;
+}
+
+.about-quote p {
+    margin: 0;
+    color: #706860;
+    font-size: .8rem;
+    letter-spacing: .12em;
+}
+
+
+/* =========================
+   TECH
+========================= */
+
+.about-tech {
+    display: grid;
+    grid-template-columns: 7rem 1fr;
+    gap: 2rem;
+    padding: clamp(5rem, 9vw, 8rem) 0;
+    border-top: 1px solid #ded4c2;
+}
+
+.tech-content {
+    max-width: 850px;
+}
+
+.about-tech .tech-content > p {
+    max-width: 650px;
+    margin-top: 2.5rem;
+}
+
+
+/* =========================
+   TABLET
+========================= */
+
+@media (max-width: 850px) {
+
+    .about-page {
+        width: min(100% - 8vw, 700px);
+    }
+
+    .about-hero {
+        grid-template-columns: 4rem 1fr;
+    }
+
+    .about-story,
+    .about-tech {
+        grid-template-columns: 4rem 1fr;
+    }
+
+    .story-copy {
+        gap: 2rem;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .feature,
+    .feature:first-child {
+        min-height: auto;
+        padding: 2.5rem 0;
+        border-right: 0;
+        border-bottom: 1px solid #ded4c2;
+    }
+
+    .feature:last-child {
+        border-bottom: 0;
+    }
+
+    .feature-number {
+        margin-bottom: 1.5rem;
+    }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 600px) {
+
+    .about-page {
+        width: min(100% - 2.5rem, 500px);
+    }
+
+    .about-hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        padding: 7rem 0 5rem;
+    }
+
+    .about-mark {
+        margin-bottom: 1.5rem;
+    }
+
+    .about-hero h1 {
+        margin: 1rem 0 2rem;
+        font-size: clamp(3rem, 13vw, 4.5rem);
+        line-height: .92;
+    }
+
+    .about-story,
+    .about-tech {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+        padding: 5rem 0;
+    }
+
+    .about-story h2,
+    .about-tech h2 {
+        font-size: clamp(2.8rem, 12vw, 4rem);
+    }
+
+    .story-copy {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin-top: 2rem;
+    }
+
+    .about-features {
+        margin: 0;
+    }
+
+    .about-quote {
+        padding: 6rem 0;
+    }
+
+    .about-quote h2 {
+        font-size: clamp(2.4rem, 10vw, 3.5rem);
+    }
+
+    .quote-mark {
+        font-size: 3rem;
+    }
+}
+
+
+/* ================================
+   ABOUT — LUXURY QUOTE
+================================ */
+
+.about-page .about-quote {
+    position: relative;
+    background: #641f31;
+    color: #f7f0e5;
+
+    padding: clamp(5rem, 9vw, 9rem)
+             clamp(2rem, 8vw, 8rem);
+
+    margin: 0;
+    overflow: hidden;
+
+    text-align: center;
+
+    box-shadow:
+        0 2rem 5rem rgba(67, 25, 35, 0.12);
+}
+
+/* elegant inner frame */
+.about-page .about-quote::before {
+    content: "";
+    position: absolute;
+    inset: 1.25rem;
+
+    border: 1px solid rgba(201, 157, 77, 0.38);
+
+    pointer-events: none;
+}
+
+/* quotation mark */
+.about-page .about-quote .quote-mark {
+    position: relative;
+    display: block;
+
+    color: #c59a4d;
+
+    font-family: Georgia, serif;
+    font-size: 5rem;
+    line-height: .5;
+
+    margin-bottom: 2rem;
+}
+
+/* main quote */
+.about-page .about-quote h2 {
+    position: relative;
+
+    max-width: 900px;
+    margin: 0 auto;
+
+    color: #f7f0e5;
+
+    font-size: clamp(2.4rem, 5vw, 5rem);
+    line-height: 1;
+    letter-spacing: -.08em;
+}
+
+/* italic wine-light accent */
+.about-page .about-quote h2 em {
+    color: #e0a6b0;
+}
+
+/* Readora signature */
+.about-page .about-quote p {
+    position: relative;
+
+    margin-top: 2.5rem;
+
+    color: rgba(247, 240, 229, .72);
+
+    font-size: .72rem;
+    letter-spacing: .22rem;
+    text-transform: uppercase;
+}
+
+/* subtle highlight */
+.about-page .about-quote::after {
+    content: "";
+    position: absolute;
+
+    width: 18rem;
+    height: 18rem;
+
+    top: -9rem;
+    right: -6rem;
+
+    border-radius: 50%;
+
+    background: rgba(255, 255, 255, .035);
+
+    pointer-events: none;
+}
+
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+    .about-page .about-quote {
+        padding: 5rem 1.5rem;
+    }
+
+    .about-page .about-quote::before {
+        inset: .8rem;
+    }
+
+    .about-page .about-quote .quote-mark {
+        font-size: 4rem;
+    }
+
+    .about-page .about-quote h2 {
+        font-size: 2.5rem;
+        line-height: 1.05;
+        letter-spacing: -.06em;
+    }
+}

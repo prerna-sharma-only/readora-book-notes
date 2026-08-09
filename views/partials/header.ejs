@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+		<title>Readora</title>
+
+		<!-- Global styles -->
+		<link rel="stylesheet" href="/css/common.css" />
+
+		<!-- Page styles -->
+		<link rel="stylesheet" href="/css/home.css" />
+
+		<link rel="stylesheet" href="/css/shelf.css" />
+
+		<link rel="stylesheet" href="/css/notes.css" />
+
+		<link rel="stylesheet" href="/css/add-book.css" />
+
+		<link rel="stylesheet" href="/css/edit.css" />
+
+		<link rel="stylesheet" href="/css/book-detail.css" />
+
+		<link rel="stylesheet" href="/css/about.css" />
+	</head>
+
+	<body>
+		<div class="global-book-mark" aria-hidden="true">
+    <svg viewBox="0 0 48 48" fill="none">
+        <path d="M8 10.5C13.5 9 19 10.5 24 14v25c-5-3.5-10.5-5-16-3.5v-25Z"/>
+        <path d="M40 10.5C34.5 9 29 10.5 24 14v25c5-3.5 10.5-5 16-3.5v-25Z"/>
+        <path d="M24 14v25"/>
+    </svg>
+</div>
+		<!-- =========================================
+         SIDE NAVIGATION
+    ========================================== -->
+
+		<button
+			class="nav-toggle"
+			type="button"
+			aria-label="Open navigation"
+			aria-expanded="false"
+		>
+			<span></span>
+			<span></span>
+			<span></span>
+		</button>
+
+		<aside class="side-nav">
+			<div class="side-nav-top">
+				<a href="/" class="side-nav-logo"> READORA </a>
+
+				<button class="nav-close" type="button" aria-label="Close navigation">
+					×
+				</button>
+			</div>
+
+			<div class="side-nav-content">
+				<p class="side-nav-label">READING JOURNAL</p>
+
+				<nav class="side-nav-links">
+					<a href="/">
+						<span>01</span>
+						HOME
+					</a>
+
+					<a href="/my-shelf">
+						<span>02</span>
+						MY SHELF
+					</a>
+
+					<a href="/add-book-page">
+						<span>03</span>
+						ADD BOOK
+					</a>
+
+					<a href="/about">
+						<span>04</span>
+						ABOUT
+					</a>
+				</nav>
+			</div>
+
+			<div class="side-nav-bottom">
+				<span> BOOKS </span>
+
+				<span> NOTES </span>
+
+				<span> MEMORIES </span>
+			</div>
+		</aside>
+
+		<div class="nav-overlay"></div>
+
+		<!-- =========================================
+         PAGE CONTENT STARTS HERE
+
+         home.ejs / add-book.ejs / etc.
+         yahin se apna content inject karenge.
+        ========================================== -->
+
+		<script>
+			document.addEventListener("DOMContentLoaded", function () {
+				const toggle = document.querySelector(".nav-toggle");
+				const close = document.querySelector(".nav-close");
+				const overlay = document.querySelector(".nav-overlay");
+				const links = document.querySelectorAll(".side-nav-links a");
+
+				function openNav() {
+					document.body.classList.add("nav-open");
+
+					toggle.setAttribute("aria-expanded", "true");
+				}
+
+				function closeNav() {
+					document.body.classList.remove("nav-open");
+
+					toggle.setAttribute("aria-expanded", "false");
+				}
+
+				toggle.addEventListener("click", openNav);
+
+				close.addEventListener("click", closeNav);
+
+				overlay.addEventListener("click", closeNav);
+
+				links.forEach(function (link) {
+					link.addEventListener("click", closeNav);
+				});
+
+				document.addEventListener("keydown", function (event) {
+					if (event.key === "Escape") {
+						closeNav();
+					}
+				});
+			});
+		</script>
+	</body>
+</html>

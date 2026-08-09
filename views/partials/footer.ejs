@@ -1,0 +1,54 @@
+<footer class="site-footer">
+
+    <div class="site-footer__inner">
+
+        <div class="site-footer__top">
+
+            <div class="site-footer__brand">
+                <a href="/">Readora.</a>
+                <p>A quiet place for books,<br>thoughts and things worth keeping.</p>
+            </div>
+
+            <div class="site-footer__message">
+                <span>READ.</span>
+                <span>REFLECT.</span>
+                <span>REMEMBER.</span>
+            </div>
+
+            <nav class="site-footer__nav">
+                <a href="/">HOME</a>
+                <a href="/add-book-page">ADD BOOK</a>
+                <a href="#" class="back-top">TOP ↑</a>
+            </nav>
+
+        </div>
+
+        <div class="site-footer__line"></div>
+
+    </div>
+
+    <div class="site-footer__bottom">
+        <div class="site-footer__bottom-inner">
+            <span>© <%= new Date().getFullYear() %> READORA</span>
+
+            <span class="made-by">
+                MADE BY <strong>PRERNA SHARMA</strong>
+            </span>
+        </div>
+    </div>
+
+</footer>
+
+<script>
+    document.querySelector(".back-top")?.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    });
+</script>
+
+</body>
+</html>

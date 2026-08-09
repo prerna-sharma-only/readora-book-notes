@@ -1,0 +1,91 @@
+<%- include("partials/header.ejs") %>
+
+
+<div class="logo">
+    Readora
+</div>
+
+<div class="nav-links">
+    <a href="/">Home</a>
+    <a href="/my-shelf">My Shelf</a>
+    <a href="/my-notes">My Notes</a>
+    <a href="/add-book-page">Add Book</a>
+</div>
+
+
+<section class="notes-header">
+
+    <p>YOUR THOUGHTS</p>
+
+    <h1>My Notes</h1>
+
+    <p>
+        The ideas, lessons and thoughts worth keeping from the books you've read.
+    </p>
+
+</section>
+
+
+<% if (locals.books && books.length > 0) { %>
+
+    <section class="notes-list">
+
+        <% for (let i = 0; i < books.length; i++) { %>
+
+            <article class="note-card">
+
+                <img
+                    src="<%= coverAPI %>/<%= books[i].cover_id %>-M.jpg"
+                    alt="<%= books[i].title %> cover"
+                >
+
+                <div class="note-content">
+
+                    <p class="book-author">
+                        <%= books[i].author %>
+                    </p>
+
+                    <h2>
+                        <%= books[i].title %>
+                    </h2>
+
+                    <p class="note-text">
+                        <%= books[i].notes %>
+                    </p>
+
+                    <p class="rating">
+                        ★ <%= books[i].rating %>/5
+                    </p>
+
+                    <a href="/edit-page/<%= books[i].id %>">
+                        Edit Note →
+                    </a>
+
+                </div>
+
+            </article>
+
+        <% } %>
+
+    </section>
+
+<% } else { %>
+
+    <section class="empty-notes">
+
+        <h2>No notes yet.</h2>
+
+        <p>
+            Add a book and write down the thoughts you want to remember.
+        </p>
+
+        <a href="/add-book-page">
+            Write your first note →
+        </a>
+
+    </section>
+
+<% } %>
+
+
+<%- include("partials/footer.ejs") %>

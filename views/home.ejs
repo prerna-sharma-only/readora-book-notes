@@ -1,0 +1,306 @@
+<%- include("partials/header.ejs") %>
+
+<main class="home-page">
+    <div class="global-book-mark" aria-hidden="true">
+    <svg viewBox="0 0 48 48" fill="none">
+        <path d="M8 10.5C13.5 9 19 10.5 24 14v25c-5-3.5-10.5-5-16-3.5v-25Z"/>
+        <path d="M40 10.5C34.5 9 29 10.5 24 14v25c5-3.5 10.5-5 16-3.5v-25Z"/>
+        <path d="M24 14v25"/>
+    </svg>
+</div>
+
+    <!-- =====================================================
+     HERO
+====================================================== -->
+
+<section class="hero">
+
+    <div class="hero-side-mark">
+        <span>READORA</span>
+        <span>VOL. 01</span>
+    </div>
+
+
+    <!-- LEFT — CONTENT -->
+
+    <div class="hero-content">
+
+        <p class="hero-label">
+            YOUR PERSONAL READING JOURNAL
+        </p>
+
+        <h1>
+            Read.
+            <br>
+            <em>Reflect.</em>
+            <br>
+            Remember.
+        </h1>
+
+        <div class="hero-bottom">
+
+            <p>
+                A quiet place for books,
+                <br>
+                thoughts and the ideas
+                <br>
+                worth keeping.
+            </p>
+
+            <a
+                class="gold-link"
+                href="/add-book-page"
+            >
+                <span>START A NEW ENTRY</span>
+                <strong>↗</strong>
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- RIGHT — BOOKSHELF VISUAL -->
+
+    <div class="hero-visual">
+
+        <div class="hero-disc">
+
+            <img
+                src="/images/readora-shelf.png"
+                alt="Vintage bookshelf with books and study objects"
+            >
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+    <!-- =====================================================
+         THE IDEA
+    ====================================================== -->
+
+    <section class="intro">
+
+        <div class="section-number">
+            01
+        </div>
+
+
+        <div class="intro-content">
+
+            <p class="eyebrow">
+                THE IDEA
+            </p>
+
+
+            <h2>
+                Books end.
+                <br>
+                The things they teach us
+                <em>don't have to.</em>
+            </h2>
+
+
+            <p class="intro-description">
+                Readora gives you a simple place to keep track
+                of the books you've read and the thoughts worth
+                keeping long after the final page.
+            </p>
+
+        </div>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         YOUR SHELF
+    ====================================================== -->
+
+    <section class="shelf">
+
+        <div class="section-heading">
+
+            <div>
+
+                <p class="eyebrow">
+                    A FEW PAGES WORTH RETURNING TO
+                </p>
+
+                <h2>
+                    From your shelf
+                </h2>
+
+            </div>
+
+
+            <a
+                class="gold-link"
+                href="/my-shelf"
+            >
+                <span>VIEW YOUR SHELF</span>
+                <strong>↗</strong>
+            </a>
+
+        </div>
+
+
+        <% if (locals.books) { %>
+
+            <div class="book-grid">
+
+                <% for (let i = 0; i < books.length && i < 3; i++) { %>
+
+                    <article class="book-card">
+
+                        <!-- Book number -->
+
+                        <div class="book-number">
+                            0<%= i + 1 %>
+                        </div>
+
+
+                        <!-- Book cover -->
+
+                        <div class="book-cover-wrap">
+
+                            <img
+                                src="<%= coverAPI %>/<%= books[i].cover_id %>-M.jpg"
+                                alt="<%= books[i].title %> cover"
+                            >
+
+                            <div class="cover-overlay">
+                                <span>READORA</span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- Book information -->
+
+                        <div class="book-details">
+
+                            <p class="book-type">
+                                READING ENTRY
+                            </p>
+
+
+                            <h2>
+                                <%= books[i].title %>
+                            </h2>
+
+
+                            <p class="book-author">
+                                <%= books[i].author %>
+                            </p>
+
+
+                            <div class="book-meta">
+
+                                <span>
+                                    RATING
+
+                                    <strong>
+                                        <%= books[i].rating %>/5
+                                    </strong>
+                                </span>
+
+
+                                <span>
+                                    <%= books[i].publish_year %>
+                                </span>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                <% } %>
+
+            </div>
+
+        <% } %>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         QUOTE
+    ====================================================== -->
+
+    <section class="quote">
+
+        <div class="quote-mark">
+            “
+        </div>
+
+
+        <p class="eyebrow">
+            A NOTE TO KEEP
+        </p>
+
+
+        <h2>
+            A good book leaves
+            <br>
+            <em>something behind.</em>
+        </h2>
+
+
+        <p class="quote-caption">
+            Keep the ideas that stayed with you.
+        </p>
+
+    </section>
+
+
+
+    <!-- =====================================================
+         CLOSING
+    ====================================================== -->
+
+    <section class="closing">
+
+        <div class="closing-number">
+            02
+        </div>
+
+
+        <p class="eyebrow">
+            WHAT'S NEXT?
+        </p>
+
+
+        <h2>
+            Finished a book?
+            <br>
+            <em>Put it on your shelf.</em>
+        </h2>
+
+
+        <!-- <a
+            class="closing-link"
+            href="/add-book-page"
+        >
+            ADD BOOK
+            <span>→</span>
+        </a> -->
+
+        <a href="/add-book-page" class="hero-add-book">
+    ADD BOOK
+    <span>→</span>
+</a>
+
+    </section>
+
+
+</main>
+
+
+<%- include("partials/footer.ejs") %>

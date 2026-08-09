@@ -1,0 +1,106 @@
+.notes-header {
+	padding: 100px 0 70px;
+	max-width: 750px;
+}
+
+.notes-header > p:first-child {
+	font-size: 12px;
+	letter-spacing: 2px;
+	color: #777269;
+	font-weight: 600;
+}
+
+.notes-header h1 {
+	font-family: "Playfair Display", serif;
+	font-size: 80px;
+	letter-spacing: -4px;
+	margin: 15px 0;
+}
+
+.notes-header p:last-child {
+	color: #777269;
+	font-size: 18px;
+}
+
+.notes-list {
+	display: flex;
+	flex-direction: column;
+	gap: 25px;
+}
+
+.note-card {
+	display: grid;
+	grid-template-columns: 180px 1fr;
+	background: #ebe5d8;
+}
+
+.note-card img {
+	width: 180px;
+	height: 270px;
+	object-fit: cover;
+}
+
+.note-content {
+	padding: 35px 45px;
+}
+
+.book-author {
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	font-size: 11px;
+	color: #777269;
+}
+
+.note-content h2 {
+	font-family: "Playfair Display", serif;
+	font-size: 35px;
+}
+
+.note-text {
+	font-family: "Playfair Display", serif;
+	font-size: 22px;
+	line-height: 1.5;
+	max-width: 700px;
+}
+
+.rating {
+	color: #777269;
+}
+
+.note-content a {
+	display: inline-block;
+	margin-top: 20px;
+	border-bottom: 1px solid;
+	font-size: 13px;
+}
+
+.empty-notes {
+	padding: 100px 0;
+	text-align: center;
+}
+
+.empty-notes h2 {
+	font-family: "Playfair Display", serif;
+	font-size: 40px;
+}
+
+.empty-notes a {
+	display: inline-block;
+	margin-top: 20px;
+	border-bottom: 1px solid;
+}
+
+@media (max-width: 650px) {
+	.note-card {
+		grid-template-columns: 1fr;
+	}
+
+	.note-card img {
+		width: 100%;
+		height: 350px;
+	}
+
+	.note-content {
+		padding: 25px;
+	}
+}

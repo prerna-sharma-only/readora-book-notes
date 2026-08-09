@@ -1,0 +1,1754 @@
+/* =========================================================
+   READORA HOME
+   Clean responsive system
+   Ivory / Wine / Antique Gold
+   ========================================================= */
+
+.home-page {
+    --paper: #f5efe4;
+    --paper-deep: #eadfce;
+    --ink: #241b18;
+    --muted: #75665d;
+    --wine: #5b1f2d;
+    --wine-dark: #42151f;
+    --gold: #b38a47;
+    --gold-soft: #d0b071;
+    --line: rgba(82, 58, 48, .18);
+
+    min-height: 100svh;
+    overflow-x: hidden;
+
+    background: var(--paper);
+    color: var(--ink);
+}
+
+.hero-book-mark {
+    position: absolute;
+    top: 2.25rem;
+    left: 0.05rem;
+    width: 2.2rem;
+    height: 2.2rem;
+    color: #b88b42;
+    background: #f6f0e5;
+    z-index: 5;
+}
+
+.hero-book-mark svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+    stroke: currentColor;
+    stroke-width: 1.25;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+@media (max-width: 700px) {
+    .hero-book-mark {
+        top: 1.25rem;
+        left: 1.25rem;
+        width: 1.7rem;
+        height: 1.7rem;
+    }
+}
+
+
+/* ---------------------------------------------------------
+   RESET
+--------------------------------------------------------- */
+
+.home-page *,
+.home-page *::before,
+.home-page *::after {
+    box-sizing: border-box;
+}
+
+.home-page img {
+    display: block;
+    max-width: 100%;
+}
+
+.home-page a {
+    color: inherit;
+}
+
+.home-page .eyebrow {
+    margin: 0;
+
+    color: var(--wine);
+
+    font-size: .625rem;
+    font-weight: 700;
+    line-height: 1.4;
+
+    letter-spacing: .22rem;
+    text-transform: uppercase;
+}
+
+
+.home-page::before {
+    content: "";
+    position: absolute;
+    top: 3.5rem;
+    left: 10%;
+    width: 80%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(179, 138, 71, 0.35) 15%,
+        rgba(179, 138, 71, 0.35) 85%,
+        transparent
+    );
+    pointer-events: none;
+}
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.home-page .hero {
+    position: relative;
+
+    width: min(100%, 90rem);
+    min-height: min(100svh, 52rem);
+
+    margin-inline: auto;
+    padding:
+        clamp(5rem, 10vh, 7rem)
+        clamp(1.5rem, 6vw, 6rem)
+        clamp(3.5rem, 7vh, 5rem);
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(20rem, .95fr);
+    align-items: center;
+
+    gap: clamp(2rem, 5vw, 5rem);
+
+    overflow: hidden;
+
+    border-bottom: 1px solid var(--line);
+}
+
+
+/* ---------------------------------------------------------
+   SIDE EDITORIAL MARK
+--------------------------------------------------------- */
+
+.home-page .hero-side-mark {
+    position: absolute;
+    left: clamp(.8rem, 2vw, 2rem);
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    gap: .45rem;
+
+    color: var(--gold);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: .55rem;
+    letter-spacing: .12rem;
+
+    writing-mode: vertical-rl;
+    text-transform: uppercase;
+}
+
+.home-page .hero-side-mark span:first-child {
+    color: var(--wine);
+    font-size: .62rem;
+}
+
+.home-page .hero-side-mark span:last-child {
+    opacity: .7;
+}
+
+
+/* ---------------------------------------------------------
+   LEFT CONTENT
+--------------------------------------------------------- */
+
+.home-page .hero-content {
+    position: relative;
+    z-index: 3;
+
+    width: min(100%, 40rem);
+
+    padding-left: clamp(1rem, 2vw, 2rem);
+}
+
+.home-page .hero-label {
+    margin: 0 0 clamp(1.5rem, 3vh, 2rem);
+
+    color: var(--wine);
+
+    font-size: clamp(.48rem, .7vw, .625rem);
+    font-weight: 700;
+    line-height: 1.4;
+
+    letter-spacing: clamp(.16rem, .3vw, .25rem);
+
+    text-transform: uppercase;
+}
+
+
+/* ---------------------------------------------------------
+   MAIN TITLE
+--------------------------------------------------------- */
+
+.home-page .hero h1 {
+    max-width: 38rem;
+
+    margin: 0;
+
+    color: var(--ink);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: clamp(3.7rem, 7.2vw, 7rem);
+    font-weight: 600;
+
+    line-height: .82;
+    letter-spacing: -.38rem;
+
+    text-wrap: balance;
+}
+
+.home-page .hero h1 em {
+    color: var(--wine);
+
+    font-style: italic;
+    font-weight: 500;
+}
+
+
+/* ---------------------------------------------------------
+   DESCRIPTION + CTA
+--------------------------------------------------------- */
+
+.home-page .hero-bottom {
+    margin-top: clamp(2.5rem, 5vh, 4rem);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.home-page .hero-bottom p {
+    max-width: 18rem;
+
+    margin: 0;
+
+    color: var(--muted);
+
+    font-size: clamp(.8rem, 1.2vw, 1rem);
+    line-height: 1.7;
+}
+
+.home-page .gold-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.15rem;
+
+    margin-top: 1.55rem;
+    padding-bottom: .6rem;
+
+    border-bottom: 1px solid var(--gold);
+
+    color: var(--ink);
+
+    font-size: .68rem;
+    font-weight: 700;
+
+    letter-spacing: .13rem;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    transition:
+        color .25s ease,
+        gap .25s ease;
+}
+
+.home-page .gold-link strong {
+    color: var(--gold);
+
+    font-size: 1.15rem;
+    font-weight: 400;
+    line-height: 1;
+}
+
+.home-page .gold-link:hover {
+    gap: 1.6rem;
+    color: var(--wine);
+}
+
+
+/* =========================================================
+   RIGHT VISUAL
+========================================================= */
+
+.home-page .hero-visual {
+    position: relative;
+
+    width: min(100%, 35rem);
+    aspect-ratio: 1;
+
+    justify-self: center;
+
+    display: grid;
+    place-items: center;
+
+    z-index: 2;
+}
+
+
+/* ---------------------------------------------------------
+   GOLD ORBITS
+--------------------------------------------------------- */
+
+.home-page .hero-visual::before,
+.home-page .hero-visual::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+}
+
+.home-page .hero-visual::before {
+    width: 94%;
+    border: 1px solid rgba(179, 138, 71, .30);
+}
+
+.home-page .hero-visual::after {
+    width: 77%;
+    border: 1px solid rgba(179, 138, 71, .10);
+}
+
+
+/* subtle gold orbit accent */
+.home-page .hero-visual {
+    isolation: isolate;
+}
+
+.home-page .hero-visual::marker {
+    display: none;
+}
+
+
+/* TOP GOLD LINE */
+.home-page .hero-visual .hero-disc::before {
+    content: "";
+    position: absolute;
+    top: -1.8rem;
+    left: 18%;
+    width: 64%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(179, 138, 71, .55),
+        transparent
+    );
+    z-index: 5;
+}
+
+
+/* ---------------------------------------------------------
+   WINE CIRCLE
+--------------------------------------------------------- */
+
+.home-page .hero-disc {
+    position: relative;
+    z-index: 2;
+
+    width: clamp(15rem, 29vw, 27rem);
+    aspect-ratio: 1;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+
+    border-radius: 50%;
+
+    background:
+        radial-gradient(
+            circle at 50% 45%,
+            #702838 0%,
+            var(--wine) 68%,
+            var(--wine-dark) 100%
+        );
+
+    box-shadow:
+        0 2rem 4rem rgba(66, 21, 31, .17),
+        inset 0 0 0 1px rgba(208, 176, 113, .28);
+}
+
+
+/* ---------------------------------------------------------
+   TRANSPARENT SHELF IMAGE
+--------------------------------------------------------- */
+
+.home-page .hero-disc img {
+    width: 112%;
+    height: 112%;
+
+    max-width: none;
+
+    object-fit: contain;
+
+    object-position: center;
+
+    filter:
+        drop-shadow(0 .8rem 1rem rgba(36, 27, 24, .22));
+
+    transform: translateY(.2rem);
+}
+
+
+/* ---------------------------------------------------------
+   DESKTOP TUNING
+--------------------------------------------------------- */
+
+@media (min-width: 1200px) {
+
+    .home-page .hero {
+        grid-template-columns: minmax(0, 1.02fr) minmax(34rem, .98fr);
+    }
+
+    .home-page .hero-content {
+        padding-left: 1.5rem;
+    }
+
+    .home-page .hero-visual {
+        width: min(100%, 38rem);
+    }
+
+    .home-page .hero-disc {
+        width: clamp(18rem, 30vw, 28rem);
+    }
+}
+
+
+/* =========================================================
+   TABLET
+   701px — 1199px
+========================================================= */
+
+@media (min-width: 701px) and (max-width: 1199px) {
+
+    .home-page .hero {
+        min-height: 46rem;
+
+        grid-template-columns:
+            minmax(0, .95fr)
+            minmax(18rem, 1.05fr);
+
+        gap: clamp(1rem, 3vw, 2.5rem);
+
+        padding:
+            clamp(4.5rem, 9vh, 6rem)
+            clamp(1.5rem, 4vw, 3.5rem)
+            4rem;
+    }
+
+    .home-page .hero-content {
+        padding-left: 1.25rem;
+    }
+
+    .home-page .hero-label {
+        margin-bottom: 1.4rem;
+    }
+
+    .home-page .hero h1 {
+        max-width: 28rem;
+
+        font-size: clamp(3.4rem, 7.1vw, 5.4rem);
+        letter-spacing: -.25rem;
+    }
+
+    .home-page .hero-bottom {
+        margin-top: 2.4rem;
+    }
+
+    .home-page .hero-bottom p {
+        max-width: 15rem;
+        font-size: .85rem;
+    }
+
+    .home-page .hero-visual {
+        width: min(100%, 29rem);
+    }
+
+    .home-page .hero-disc {
+        width: clamp(14rem, 31vw, 20rem);
+    }
+
+    .home-page .gold-link {
+        font-size: .6rem;
+        letter-spacing: .1rem;
+    }
+}
+
+
+/* =========================================================
+   SMALL TABLET
+   601px — 700px
+
+   Still side-by-side, but compact.
+========================================================= */
+
+@media (min-width: 601px) and (max-width: 700px) {
+
+    .home-page .hero {
+        min-height: 43rem;
+
+        grid-template-columns:
+            minmax(0, .95fr)
+            minmax(15rem, 1.05fr);
+
+        gap: .75rem;
+
+        padding:
+            5rem 1.4rem 3.5rem;
+    }
+
+    .home-page .hero-side-mark {
+        left: .35rem;
+        font-size: .45rem;
+    }
+
+    .home-page .hero-side-mark span:first-child {
+        font-size: .5rem;
+    }
+
+    .home-page .hero-content {
+        padding-left: 1rem;
+    }
+
+    .home-page .hero-label {
+        margin-bottom: 1.2rem;
+
+        font-size: .47rem;
+        letter-spacing: .14rem;
+    }
+
+    .home-page .hero h1 {
+        max-width: 20rem;
+
+        font-size: clamp(3rem, 7.5vw, 3.7rem);
+        letter-spacing: -.2rem;
+    }
+
+    .home-page .hero-bottom {
+        margin-top: 2rem;
+    }
+
+    .home-page .hero-bottom p {
+        max-width: 12rem;
+        font-size: .75rem;
+    }
+
+    .home-page .gold-link {
+        margin-top: 1.1rem;
+
+        gap: .8rem;
+
+        font-size: .52rem;
+        letter-spacing: .08rem;
+    }
+
+    .home-page .gold-link strong {
+        font-size: 1rem;
+    }
+
+    .home-page .hero-visual {
+        width: min(100%, 22rem);
+    }
+
+    .home-page .hero-disc {
+        width: clamp(12rem, 31vw, 17rem);
+    }
+}
+
+
+/* =========================================================
+   MOBILE
+   600px AND BELOW
+
+   Text first.
+   Visual second.
+   ZERO overlap.
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .home-page {
+        min-height: auto;
+    }
+
+    .home-page .hero {
+        width: 100%;
+        min-height: auto;
+
+        padding:
+            5.5rem
+            clamp(1.2rem, 6vw, 1.7rem)
+            3.5rem;
+
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+
+        gap: 0;
+
+        overflow: hidden;
+    }
+
+
+    /* side editorial mark is unnecessary on phone */
+
+    .home-page .hero-side-mark {
+        display: none;
+    }
+
+
+    /* CONTENT */
+
+    .home-page .hero-content {
+        width: 100%;
+        max-width: none;
+
+        padding: 0;
+    }
+
+    .home-page .hero-label {
+        margin-bottom: 1.5rem;
+
+        font-size: clamp(.43rem, 1.9vw, .55rem);
+        letter-spacing: .14rem;
+    }
+
+    .home-page .hero h1 {
+        width: 100%;
+        max-width: none;
+
+        font-size:
+            clamp(
+                3rem,
+                14vw,
+                4.6rem
+            );
+
+        line-height: .85;
+        letter-spacing: -.2rem;
+
+        text-wrap: initial;
+    }
+
+
+    /* DESCRIPTION */
+
+    .home-page .hero-bottom {
+        width: 100%;
+        max-width: 18rem;
+
+        margin-top: 2.4rem;
+    }
+
+    .home-page .hero-bottom p {
+        max-width: 15rem;
+
+        font-size: .82rem;
+        line-height: 1.7;
+    }
+
+    .home-page .gold-link {
+        margin-top: 1.25rem;
+
+        gap: .85rem;
+
+        font-size: .57rem;
+        letter-spacing: .09rem;
+    }
+
+    .home-page .gold-link strong {
+        font-size: 1rem;
+    }
+
+
+    /* VISUAL — NORMAL FLOW */
+
+    .home-page .hero-visual {
+        width: 100%;
+        max-width: none;
+
+        aspect-ratio: 1;
+
+        margin-top: 3.8rem;
+
+        flex: none;
+
+        display: grid;
+        place-items: center;
+    }
+
+
+    /* ORBITS */
+
+    .home-page .hero-visual::before {
+        width: 92%;
+    }
+
+    .home-page .hero-visual::after {
+        width: 75%;
+    }
+
+
+    /* WINE CIRCLE */
+
+    .home-page .hero-disc {
+        width:
+            min(
+                72vw,
+                19rem
+            );
+    }
+
+    .home-page .hero-disc img {
+        width: 112%;
+        height: 112%;
+    }
+}
+
+
+/* =========================================================
+   SMALL PHONE
+   420px AND BELOW
+========================================================= */
+
+@media (max-width: 420px) {
+
+    .home-page .hero {
+        padding:
+            5rem
+            1.15rem
+            3rem;
+    }
+
+    .home-page .hero-label {
+        margin-bottom: 1.3rem;
+
+        font-size: .43rem;
+        letter-spacing: .115rem;
+    }
+
+    .home-page .hero h1 {
+        font-size: clamp(2.75rem, 14.5vw, 3.7rem);
+        letter-spacing: -.16rem;
+    }
+
+    .home-page .hero-bottom {
+        margin-top: 2rem;
+    }
+
+    .home-page .hero-bottom p {
+        max-width: 14rem;
+        font-size: .76rem;
+    }
+
+    .home-page .gold-link {
+        margin-top: 1.15rem;
+
+        font-size: .53rem;
+    }
+
+    .home-page .hero-visual {
+        margin-top: 3.2rem;
+    }
+
+    .home-page .hero-disc {
+        width: min(72vw, 17rem);
+    }
+}
+
+
+/* =========================================================
+   VERY SMALL PHONE
+   360px AND BELOW
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .home-page .hero {
+        padding:
+            4.7rem
+            1rem
+            2.7rem;
+    }
+
+    .home-page .hero h1 {
+        font-size: 2.65rem;
+        letter-spacing: -.14rem;
+    }
+
+    .home-page .hero-bottom p {
+        font-size: .72rem;
+    }
+
+    .home-page .hero-visual {
+        margin-top: 2.8rem;
+    }
+
+    .home-page .hero-disc {
+        width: 15.5rem;
+    }
+}
+
+/* =========================================================
+   THE IDEA
+========================================================= */
+
+.home-page .intro {
+    width: min(100%, 80rem);
+
+    margin-inline: auto;
+
+    display: grid;
+    grid-template-columns: 5rem minmax(0, 1fr);
+
+    gap: 2rem;
+
+    padding:
+        clamp(5rem, 10vw, 9rem)
+        clamp(1.5rem, 6vw, 6rem);
+
+    border-bottom: 1px solid var(--line);
+}
+
+.home-page .section-number {
+    color: var(--gold);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 1.1rem;
+}
+
+.home-page .intro-content {
+    max-width: 66rem;
+}
+
+.home-page .intro-content .eyebrow {
+    margin-bottom: 2rem;
+}
+
+.home-page .intro h2,
+.home-page .section-heading h2,
+.home-page .closing h2 {
+    margin: 0;
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-weight: 500;
+}
+
+.home-page .intro h2 {
+    max-width: 62rem;
+
+    font-size: clamp(3rem, 6vw, 5.25rem);
+    line-height: .94;
+    letter-spacing: -.25rem;
+}
+
+.home-page .intro h2 em {
+    color: var(--wine);
+    font-style: italic;
+}
+
+.home-page .intro-description {
+    max-width: 42rem;
+
+    margin: 3rem 0 0;
+
+    color: var(--muted);
+
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+
+/* =========================================================
+   YOUR SHELF
+========================================================= */
+
+.home-page .shelf {
+    width: min(100%, 80rem);
+
+    margin-inline: auto;
+
+    padding:
+        clamp(5rem, 9vw, 8rem)
+        clamp(1.5rem, 6vw, 6rem)
+        clamp(6rem, 10vw, 9rem);
+}
+
+.home-page .section-heading {
+    margin-bottom: 3rem;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 2rem;
+}
+
+.home-page .section-heading .eyebrow {
+    margin-bottom: 1rem;
+}
+
+.home-page .section-heading h2 {
+    font-size: clamp(3rem, 6vw, 5rem);
+    line-height: .9;
+    letter-spacing: -.25rem;
+}
+
+
+/* =========================================================
+   BOOK GRID
+========================================================= */
+
+.home-page .book-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 2rem;
+
+    align-items: start;
+}
+
+.home-page .book-card {
+    position: relative;
+
+    overflow: hidden;
+
+    background: #eadfcf;
+
+    border: 1px solid rgba(91, 31, 45, .18);
+
+    box-shadow:
+        0 1.2rem 3rem rgba(66, 21, 31, .07);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+.home-page .book-card:hover {
+    transform: translateY(-.5rem);
+
+    box-shadow:
+        0 1.8rem 4rem rgba(66, 21, 31, .13);
+}
+
+
+/* BOOK NUMBER */
+
+.home-page .book-number {
+    position: absolute;
+
+    top: .9rem;
+    left: .9rem;
+
+    z-index: 3;
+
+    width: 2.1rem;
+    height: 2.1rem;
+
+    display: grid;
+    place-items: center;
+
+    border-radius: 50%;
+
+    background: var(--wine);
+    color: var(--gold-soft);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: .7rem;
+}
+
+
+/* BOOK COVER */
+
+.home-page .book-cover-wrap {
+    position: relative;
+
+    overflow: hidden;
+
+    background: var(--wine-dark);
+}
+
+.home-page .book-cover-wrap::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: 2;
+
+    pointer-events: none;
+
+    background:
+        linear-gradient(
+            135deg,
+            rgba(255,255,255,.08),
+            transparent 35%,
+            rgba(91,31,45,.08)
+        );
+}
+
+.home-page .book-cover-wrap::after {
+    content: "";
+
+    position: absolute;
+
+    right: 0;
+    bottom: 0;
+    left: 0;
+
+    height: .25rem;
+
+    background: var(--gold);
+}
+
+.home-page .book-card .book-cover-wrap img {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+
+    object-fit: cover;
+
+    transition:
+        transform .5s ease,
+        filter .5s ease;
+}
+
+.home-page .book-card:hover
+.book-cover-wrap img {
+    transform: scale(1.035);
+    filter: saturate(.88);
+}
+
+
+/* COVER LABEL */
+
+.home-page .cover-overlay {
+    position: absolute;
+
+    right: .9rem;
+    bottom: .9rem;
+
+    z-index: 3;
+
+    padding: .35rem .55rem;
+
+    border: 1px solid rgba(255,255,255,.45);
+
+    color: rgba(255,255,255,.9);
+
+    font-size: .43rem;
+    letter-spacing: .12rem;
+}
+
+
+/* BOOK DETAILS */
+
+.home-page .book-details {
+    padding: 1.7rem 1.4rem 1.5rem;
+}
+
+.home-page .book-type {
+    margin: 0 0 .8rem;
+
+    color: var(--gold);
+
+    font-size: .5rem;
+    font-weight: 700;
+
+    letter-spacing: .15rem;
+    text-transform: uppercase;
+}
+
+.home-page .book-details h2 {
+    margin: 0 0 .6rem;
+
+    color: var(--ink);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 1.7rem;
+    font-weight: 600;
+    line-height: 1.05;
+}
+
+.home-page .book-author {
+    margin: 0;
+
+    color: var(--muted);
+    font-size: .8rem;
+}
+
+.home-page .book-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    margin-top: 1.4rem;
+    padding: .8rem 0;
+
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+
+    color: var(--muted);
+
+    font-size: .55rem;
+    letter-spacing: .06rem;
+
+    text-transform: uppercase;
+}
+
+.home-page .book-meta span:first-child {
+    display: flex;
+    gap: .4rem;
+}
+
+.home-page .book-meta strong {
+    color: var(--wine);
+}
+
+
+/* =========================================================
+   QUOTE
+========================================================= */
+
+.home-page .quote {
+    position: relative;
+
+    width: 100%;
+
+    padding:
+        clamp(6rem, 11vw, 9rem)
+        1.5rem;
+
+    overflow: hidden;
+
+    background: var(--wine);
+    color: var(--paper);
+
+    text-align: center;
+}
+
+.home-page .quote::before,
+.home-page .quote::after {
+    content: "";
+
+    position: absolute;
+
+    border: 1px solid rgba(208,176,113,.25);
+    border-radius: 50%;
+
+    pointer-events: none;
+}
+
+.home-page .quote::before {
+    width: 27rem;
+    height: 27rem;
+
+    left: -13rem;
+    bottom: -18rem;
+}
+
+.home-page .quote::after {
+    width: 18rem;
+    height: 18rem;
+
+    right: -9rem;
+    top: -10rem;
+}
+
+.home-page .quote-mark {
+    position: absolute;
+
+    top: 1.5rem;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    color: var(--gold);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 6rem;
+    line-height: 1;
+}
+
+.home-page .quote .eyebrow {
+    position: relative;
+    z-index: 2;
+
+    margin-bottom: 2rem;
+
+    color: var(--gold-soft);
+}
+
+.home-page .quote h2 {
+    position: relative;
+    z-index: 2;
+
+    max-width: 62rem;
+
+    margin: 0 auto 2rem;
+
+    color: var(--paper);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: clamp(3rem, 6vw, 5.5rem);
+    font-weight: 500;
+
+    line-height: .95;
+    letter-spacing: -.25rem;
+}
+
+.home-page .quote h2 em {
+    color: var(--gold-soft);
+    font-style: italic;
+}
+
+.home-page .quote-caption {
+    position: relative;
+    z-index: 2;
+
+    margin: 0;
+
+    color: rgba(245,239,228,.72);
+
+    font-size: .85rem;
+}
+
+
+/* =========================================================
+   CLOSING
+========================================================= */
+
+.home-page .closing {
+    position: relative;
+
+    width: min(100%, 80rem);
+
+    margin-inline: auto;
+
+    padding:
+        clamp(6rem, 11vw, 10rem)
+        clamp(1.5rem, 6vw, 6rem)
+        clamp(7rem, 12vw, 11rem);
+
+    overflow: hidden;
+}
+
+.home-page .closing-number {
+    position: absolute;
+
+    top: clamp(5rem, 10vw, 8rem);
+    right: clamp(1.5rem, 6vw, 6rem);
+
+    color: var(--gold);
+
+    font-family:
+        "Playfair Display",
+        Georgia,
+        serif;
+
+    font-size: 1.1rem;
+}
+
+.home-page .closing .eyebrow {
+    margin-bottom: 2rem;
+}
+
+.home-page .closing h2 {
+    max-width: 60rem;
+
+    margin: 0 0 3rem;
+
+    color: var(--ink);
+
+    font-size: clamp(3.2rem, 7vw, 6.4rem);
+
+    line-height: .88;
+    letter-spacing: -.3rem;
+}
+
+.home-page .closing h2 em {
+    color: var(--wine);
+    font-style: italic;
+}
+
+.home-page .closing-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 1.3rem;
+
+    padding-bottom: .6rem;
+
+    border-bottom: 1px solid var(--gold);
+
+    color: var(--wine);
+
+    font-size: .68rem;
+    font-weight: 700;
+
+    letter-spacing: .13rem;
+
+    text-decoration: none;
+    text-transform: uppercase;
+
+    transition: gap .25s ease;
+}
+
+.home-page .closing-link span {
+    color: var(--gold);
+    font-size: 1.2rem;
+}
+
+.home-page .closing-link:hover {
+    gap: 1.8rem;
+}
+
+
+/* =========================================================
+   TABLET — REST OF PAGE
+========================================================= */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    .home-page .intro {
+        grid-template-columns: 3.5rem 1fr;
+        gap: 1.5rem;
+
+        padding-inline: 2rem;
+    }
+
+    .home-page .shelf {
+        padding-inline: 2rem;
+    }
+
+    .home-page .book-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 1.5rem;
+    }
+
+    .home-page .closing {
+        padding-inline: 2rem;
+    }
+}
+
+
+/* =========================================================
+   MOBILE — REST OF PAGE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .home-page .intro {
+        display: block;
+
+        padding:
+            5rem
+            1.25rem;
+    }
+
+    .home-page .section-number {
+        margin-bottom: 1.5rem;
+    }
+
+    .home-page .intro-content .eyebrow {
+        margin-bottom: 1.5rem;
+    }
+
+    .home-page .intro h2 {
+        font-size: clamp(2.6rem, 11vw, 3.7rem);
+        letter-spacing: -.16rem;
+    }
+
+    .home-page .intro-description {
+        margin-top: 2rem;
+        font-size: .85rem;
+    }
+
+
+    .home-page .shelf {
+        padding:
+            4.5rem
+            1.25rem
+            5.5rem;
+    }
+
+    .home-page .section-heading {
+        display: block;
+        margin-bottom: 2.3rem;
+    }
+
+    .home-page .section-heading h2 {
+        font-size: clamp(2.7rem, 11vw, 3.8rem);
+        letter-spacing: -.16rem;
+    }
+
+    .home-page .section-heading .gold-link {
+        margin-top: 1.5rem;
+    }
+
+    .home-page .book-grid {
+        grid-template-columns: 1fr;
+        gap: 1.7rem;
+    }
+
+    .home-page .book-card {
+        width: min(100%, 24rem);
+        margin-inline: auto;
+    }
+
+
+    .home-page .quote {
+        padding:
+            5.5rem
+            1.25rem;
+    }
+
+    .home-page .quote h2 {
+        font-size: clamp(2.7rem, 11vw, 3.8rem);
+        letter-spacing: -.16rem;
+    }
+
+
+    .home-page .closing {
+        padding:
+            5.5rem
+            1.25rem
+            7rem;
+    }
+
+    .home-page .closing-number {
+        display: none;
+    }
+
+    .home-page .closing h2 {
+        font-size: clamp(3rem, 12vw, 4.2rem);
+        letter-spacing: -.18rem;
+    }
+}
+
+
+/* =========================================================
+   REDUCED MOTION
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .home-page *,
+    .home-page *::before,
+    .home-page *::after {
+        scroll-behavior: auto !important;
+        transition: none !important;
+    }
+}
+
+
+/* =========================================================
+   HERO — FINAL CLEAN DESKTOP
+========================================================= */
+
+@media (min-width: 1001px) {
+
+    .home-page .hero {
+        grid-template-columns: minmax(0, .92fr) minmax(30rem, 1.08fr);
+        gap: clamp(2rem, 4vw, 5rem);
+    }
+
+    .home-page .hero-content {
+        width: 100%;
+        max-width: 36rem;
+        padding-left: clamp(1rem, 2vw, 1.5rem);
+        z-index: 5;
+    }
+
+    .home-page .hero h1 {
+        max-width: 32rem;
+        font-size: clamp(4rem, 6vw, 6rem);
+        line-height: .84;
+        letter-spacing: -.32rem;
+    }
+
+    .home-page .hero-visual {
+        width: min(100%, 36rem);
+        justify-self: center;
+        min-width: 0;
+        z-index: 2;
+    }
+
+    .home-page .hero-disc {
+        width: clamp(19rem, 29vw, 27rem);
+        background:
+            radial-gradient(
+                circle at 50% 45%,
+                #702838 0%,
+                var(--wine) 68%,
+                var(--wine-dark) 100%
+            );
+    }
+
+    .home-page .hero-disc img {
+        width: 94%;
+        height: 94%;
+        object-fit: contain;
+        object-position: center;
+        transform: none;
+    }
+}
+
+
+
+/* =========================================================
+   HOMEPAGE — CURATED SHELF
+   Luxury editorial treatment
+   ========================================================= */
+
+.home-page .shelf {
+    position: relative;
+    padding-top: clamp(6rem, 10vw, 9rem);
+    padding-bottom: clamp(7rem, 12vw, 11rem);
+}
+
+/* subtle editorial divider */
+.home-page .shelf::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 7%;
+    right: 7%;
+    height: 1px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(179, 138, 71, .32) 18%,
+        rgba(179, 138, 71, .32) 82%,
+        transparent
+    );
+}
+
+/* heading */
+.home-page .shelf .section-heading {
+    margin-bottom: clamp(3rem, 5vw, 4.5rem);
+}
+
+/* tiny editorial label */
+.home-page .shelf .section-heading .eyebrow {
+    color: var(--gold);
+    letter-spacing: .25rem;
+}
+
+/* shelf heading */
+.home-page .shelf .section-heading h2 {
+    max-width: 40rem;
+    font-size: clamp(3.2rem, 6vw, 5.2rem);
+    line-height: .88;
+    letter-spacing: -.28rem;
+}
+
+/* book layout */
+.home-page .shelf .book-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1.2rem, 2.5vw, 2.4rem);
+}
+
+/* elegant card */
+.home-page .shelf .book-card {
+    background: #eadfcf;
+    border: 1px solid rgba(91, 31, 45, .16);
+
+    box-shadow:
+        0 1rem 2.5rem rgba(66, 21, 31, .055);
+
+    transition:
+        transform .45s cubic-bezier(.2,.7,.2,1),
+        box-shadow .45s ease;
+}
+
+/* luxury hover */
+.home-page .shelf .book-card:hover {
+    transform: translateY(-.7rem);
+
+    box-shadow:
+        0 1.8rem 4rem rgba(66, 21, 31, .13);
+}
+
+/* keep every cover area visually consistent */
+.home-page .shelf .book-cover-wrap {
+    aspect-ratio: 2 / 3;
+}
+
+/* image */
+.home-page .shelf .book-cover-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* details slightly more refined */
+.home-page .shelf .book-details {
+    padding: 1.65rem 1.45rem 1.4rem;
+}
+
+/* title */
+.home-page .shelf .book-details h2 {
+    font-size: clamp(1.35rem, 2vw, 1.75rem);
+    line-height: 1.02;
+}
+
+/* author */
+.home-page .shelf .book-author {
+    color: var(--wine);
+    letter-spacing: .14rem;
+    text-transform: uppercase;
+    font-size: .68rem;
+}
+
+/* metadata */
+.home-page .shelf .book-meta {
+    margin-top: 1.5rem;
+}
+
+/* number */
+.home-page .shelf .book-number {
+    width: 2.15rem;
+    height: 2.15rem;
+    font-size: .66rem;
+}
+
+/* view shelf link */
+.home-page .shelf .gold-link {
+    margin-top: 0;
+}
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .home-page .shelf {
+        padding-top: 5rem;
+        padding-bottom: 6rem;
+    }
+
+    .home-page .shelf .section-heading h2 {
+        font-size: clamp(2.8rem, 11vw, 3.8rem);
+        letter-spacing: -.17rem;
+    }
+
+    .home-page .shelf .book-grid {
+        grid-template-columns: 1fr;
+        gap: 1.8rem;
+    }
+
+    .home-page .shelf .book-card {
+        width: min(100%, 23rem);
+        margin-inline: auto;
+    }
+}
+
+
+.home-page .shelf .book-card {
+    display: flex;
+    flex-direction: column;
+}
+
+.home-page .shelf .book-details {
+    flex: 1;
+}
+
+.home-page .shelf .book-details h2 {
+    min-height: 3.6rem;
+}
+
+
+
+.hero-add-book {
+    display: inline-flex;
+    align-items: center;
+    gap: 24px;
+    margin-top: 52px;
+    padding-bottom: 14px;
+    border-bottom: 1px solid #b58a43;
+
+    color: #741f36;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.2px;
+    text-transform: uppercase;
+
+    transition: all 0.3s ease;
+}
+
+.hero-add-book span {
+    color: #b58a43;
+    font-size: 22px;
+    font-weight: 300;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+.hero-add-book:hover span {
+    transform: translateX(6px);
+}
+
+.hero-add-book:hover {
+    color: #4d1425;
+}

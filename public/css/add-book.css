@@ -1,0 +1,650 @@
+/* =========================================================
+   READORA — ADD BOOK
+   ========================================================= */
+
+body {
+    background: #f5f0e6;
+    color: #241916;
+}
+
+
+/* =========================================================
+   MAIN
+   ========================================================= */
+
+.add-book-page {
+    width: 100%;
+    overflow: hidden;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.add-book-intro {
+    width: min(1180px, calc(100% - 80px));
+    margin: 0 auto;
+
+    padding: 105px 0 70px;
+
+    position: relative;
+}
+
+
+/* small top label */
+
+.add-book-kicker {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+
+    margin-bottom: 30px;
+
+    color: #6f1f32;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+.add-book-kicker span:first-child {
+    color: #b88732;
+}
+
+
+/* heading */
+
+.add-book-heading {
+    max-width: 900px;
+}
+
+.add-book-heading h1 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(64px, 8vw, 112px);
+    line-height: 0.88;
+    letter-spacing: -5px;
+    font-weight: 500;
+
+    color: #241916;
+}
+
+.add-book-heading h1 em {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #6f1f32;
+
+    font-weight: 400;
+    font-style: italic;
+}
+
+
+.add-book-heading p {
+    max-width: 590px;
+
+    margin: 42px 0 0;
+
+    color: #6c625b;
+
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* decorative mark */
+
+.add-book-mark {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    width: 180px;
+
+    margin-top: 45px;
+
+    color: #b88732;
+
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+.add-book-mark span:first-child,
+.add-book-mark span:last-child {
+    height: 1px;
+    flex: 1;
+
+    background: #d7c7ae;
+}
+
+
+/* =========================================================
+   FORM SECTION
+   ========================================================= */
+
+.add-book-form-section {
+    width: min(1180px, calc(100% - 80px));
+    margin: 0 auto 120px;
+
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 35px;
+
+    align-items: start;
+}
+
+
+/* side label */
+
+.form-side-note {
+    padding-top: 40px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+
+    color: #6f1f32;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 3px;
+
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+}
+
+.form-side-note strong {
+    color: #b88732;
+}
+
+
+/* =========================================================
+   FORM CARD
+   ========================================================= */
+
+.book-form {
+    position: relative;
+
+    background: #6f1f32;
+
+    padding: 55px 60px 45px;
+
+    box-sizing: border-box;
+
+    color: #f7f1e7;
+
+    box-shadow:
+        0 22px 60px rgba(55, 24, 28, 0.10);
+}
+
+
+/* thin inner border */
+
+.book-form::before {
+    content: "";
+
+    position: absolute;
+    inset: 14px;
+
+    border: 1px solid rgba(220, 182, 105, 0.28);
+
+    pointer-events: none;
+}
+
+
+/* =========================================================
+   FORM HEADER
+   ========================================================= */
+
+.form-header {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding-bottom: 40px;
+
+    border-bottom: 1px solid rgba(220, 182, 105, 0.35);
+}
+
+
+.form-eyebrow {
+    display: block;
+
+    margin-bottom: 12px;
+
+    color: #c99d49;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+
+.form-header h2 {
+    margin: 0;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(30px, 4vw, 48px);
+    line-height: 1;
+
+    font-weight: 400;
+    letter-spacing: -1px;
+
+    color: #f8f1e7;
+}
+
+
+.form-number {
+    padding-top: 3px;
+
+    color: #c99d49;
+
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+
+/* =========================================================
+   FIELDS
+   ========================================================= */
+
+.form-fields {
+    position: relative;
+    z-index: 1;
+
+    padding-top: 42px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px 24px;
+}
+
+
+.field {
+    min-width: 0;
+}
+
+
+.field label {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #e2c987;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+}
+
+
+/* all text inputs */
+
+.field input,
+.field textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid rgba(255, 244, 224, 0.28);
+    border-radius: 0;
+
+    background: rgba(255, 248, 236, 0.08);
+
+    color: #fff8ef;
+
+    font-family: inherit;
+    font-size: 15px;
+
+    outline: none;
+
+    transition:
+        border-color 0.25s ease,
+        background 0.25s ease;
+}
+
+
+.field input {
+    height: 58px;
+    padding: 0 17px;
+}
+
+
+.field input::placeholder,
+.field textarea::placeholder {
+    color: rgba(248, 241, 231, 0.55);
+}
+
+
+.field input:focus,
+.field textarea:focus {
+    border-color: #d0a14e;
+    background: rgba(255, 248, 236, 0.13);
+}
+
+
+/* =========================================================
+   RATING
+   ========================================================= */
+
+.rating-input {
+    display: flex;
+    align-items: center;
+
+    border: 1px solid rgba(255, 244, 224, 0.28);
+
+    background: rgba(255, 248, 236, 0.08);
+}
+
+
+.rating-input input {
+    border: 0 !important;
+    background: transparent !important;
+
+    width: 100%;
+}
+
+
+.rating-input span {
+    padding-right: 18px;
+
+    color: #d6b86d;
+
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+}
+
+
+/* remove number arrows */
+
+.rating-input input::-webkit-inner-spin-button,
+.rating-input input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.rating-input input {
+    appearance: textfield;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.date-input {
+    position: relative;
+
+    border: 1px solid rgba(255, 244, 224, 0.28);
+
+    background: rgba(255, 248, 236, 0.08);
+}
+
+
+.date-input input {
+    border: 0 !important;
+
+    color: #fff8ef;
+}
+
+
+.date-input input::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    opacity: 0.75;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   NOTES
+   ========================================================= */
+
+.notes-field {
+    grid-column: 1 / -1;
+
+    margin-top: 5px;
+}
+
+
+.notes-field textarea {
+    min-height: 230px;
+
+    padding: 18px;
+
+    line-height: 1.7;
+
+    resize: vertical;
+}
+
+
+.notes-caption {
+    display: block;
+
+    margin-top: 10px;
+
+    color: rgba(248, 241, 231, 0.48);
+
+    font-size: 9px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+
+/* =========================================================
+   FORM FOOTER
+   ========================================================= */
+
+.form-footer {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+
+    gap: 30px;
+
+    margin-top: 45px;
+    padding-top: 35px;
+
+    border-top: 1px solid rgba(220, 182, 105, 0.35);
+}
+
+
+.form-footer p {
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    color: rgba(248, 241, 231, 0.65);
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+
+.form-footer button {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    padding: 15px 0;
+
+    border: 0;
+    border-bottom: 1px solid #d0a14e;
+
+    background: transparent;
+
+    color: #f8f1e7;
+
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+
+    cursor: pointer;
+
+    transition:
+        color 0.25s ease,
+        gap 0.25s ease;
+}
+
+
+.form-footer button strong {
+    color: #d0a14e;
+
+    font-size: 20px;
+    font-weight: 400;
+}
+
+
+.form-footer button:hover {
+    gap: 34px;
+    color: #e0bd72;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 900px) {
+
+    .add-book-intro {
+        width: calc(100% - 50px);
+        padding-top: 80px;
+    }
+
+    .add-book-form-section {
+        width: calc(100% - 50px);
+
+        grid-template-columns: 1fr;
+        gap: 15px;
+
+        margin-bottom: 80px;
+    }
+
+    .form-side-note {
+        writing-mode: horizontal-tb;
+        transform: none;
+
+        padding-top: 0;
+
+        flex-direction: row;
+        gap: 8px;
+    }
+
+    .book-form {
+        padding: 45px 35px 35px;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .add-book-intro {
+        width: calc(100% - 34px);
+
+        padding: 65px 0 50px;
+    }
+
+    .add-book-kicker {
+        gap: 14px;
+
+        font-size: 9px;
+        letter-spacing: 3px;
+    }
+
+    .add-book-heading h1 {
+        font-size: clamp(55px, 15vw, 78px);
+        letter-spacing: -3px;
+    }
+
+    .add-book-heading p {
+        margin-top: 30px;
+
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .add-book-form-section {
+        width: calc(100% - 34px);
+    }
+
+    .book-form {
+        padding: 35px 24px 28px;
+    }
+
+    .book-form::before {
+        inset: 9px;
+    }
+
+    .form-header {
+        padding-bottom: 30px;
+    }
+
+    .form-header h2 {
+        font-size: 31px;
+    }
+
+    .form-number {
+        font-size: 8px;
+        letter-spacing: 2px;
+    }
+
+    .form-fields {
+        grid-template-columns: 1fr;
+        gap: 24px;
+
+        padding-top: 32px;
+    }
+
+    .notes-field {
+        grid-column: 1;
+    }
+
+    .form-footer {
+        flex-direction: column;
+        align-items: flex-start;
+
+        margin-top: 35px;
+        padding-top: 28px;
+    }
+
+    .form-footer button {
+        width: 100%;
+        justify-content: space-between;
+    }
+}
+
+
+@media (max-width: 400px) {
+
+    .add-book-heading h1 {
+        font-size: 51px;
+    }
+
+    .book-form {
+        padding: 30px 18px 25px;
+    }
+
+    .form-header h2 {
+        font-size: 27px;
+    }
+
+    .field input {
+        height: 54px;
+    }
+}
