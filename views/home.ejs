@@ -168,10 +168,12 @@
 
                         <div class="book-cover-wrap">
 
-                            <img
+                            <a href="/book-detail/<%= books[i].id %>">
+                                <img
                                 src="<%= coverAPI %>/<%= books[i].cover_id %>-M.jpg"
                                 alt="<%= books[i].title %> cover"
-                            >
+                                >
+                            </a>
 
                             <div class="cover-overlay">
                                 <span>READORA</span>

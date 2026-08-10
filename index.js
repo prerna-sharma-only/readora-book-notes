@@ -169,7 +169,7 @@ app.post("/delete-book/:id", async (req, res) => {
             return res.status(404).send("Book not found.");
         }
 
-        res.redirect("/");
+        res.redirect("/my-shelf");
 
     } catch (error) {
         console.log("Error deleting book:", error);
