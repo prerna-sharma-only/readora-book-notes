@@ -1,30 +1,39 @@
 <table style="border: none; width: 100%;">
 <tr style="border: none;">
 
-<td style="border: none; width: 55%; vertical-align: middle;">
+<td width="34%" align="center">
 
-<h1>
-  <font color="#7B2038" size="7">
-    READORA
-  </font>
-</h1>
+<img src="/public/images/readora-shelf.png" width="300" alt="Book Shelf"/>
+
+</td>
+
+<td style="border: none; width: 55%; vertical-align: middle;" width="66%">
+
+# READORA    
+
+> <img src="https://readme-typing-svg.demolab.com?font=Playfair+Display&size=26&duration=3000&pause=2000&color=7B2038&center=false&vCenter=true&width=600&lines=Books+worth+remembering."
+  alt="READORA">
 
 <p>
   <font color="#8B5E3C">
-    <i>A personal reading journal for books<br>
-    worth remembering.</i>
+    <i>A quiet archive for the books you've read, the thoughts you've kept, and the ideas worth returning to.</i>
   </font>
 </p>
 
 <p>
   <strong>Read. Reflect. Remember.</strong>
-</p>
+</p> 
 
-</td>
 
-<td style="border: none; width: 45%; text-align: center; vertical-align: middle;">
+<img src="https://img.icons8.com/ios/100/7B2038/open-book.png" alt="book" width="40" height="40" />    
 
-<img src="./public/images/readora-shelf.png" width="230">
+<a href="https://github.com/prerna-sharma-only/readora-book-notes">
+<img src="https://img.shields.io/badge/GitHub%20Repository-7B2038?style=for-the-badge&logo=github&logoColor=white"
+    alt="GitHub Repository">
+</a>      
+
+
+
 
 </td>
 
@@ -36,7 +45,7 @@
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> The idea behind Readora
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> The idea behind Readora
 
 > *Some books end. Their ideas don't.*
 
@@ -49,7 +58,7 @@ notes, and reflections in one quiet collection.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> What Readora Does
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> What Readora Does
 
 Readora allows you to maintain a personal collection of books and keep
 the experience around each book in one place.
@@ -67,7 +76,7 @@ the experience around each book in one place.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Tech Stack
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Tech Stack
 
 Readora uses a simple full-stack architecture focused on server-side
 rendering and API-driven book information.
@@ -84,7 +93,7 @@ rendering and API-driven book information.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Architecture
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Architecture
 
 The application follows a straightforward request flow:
 
@@ -116,7 +125,7 @@ EJS then brings the data together into the final pages.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Reading Room
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Reading Room
 
 A glimpse into the Readora experience.
 
@@ -137,7 +146,7 @@ A glimpse into the Readora experience.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> The Reading Experience
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> The Reading Experience
 
 Readora was intentionally designed to feel less like a conventional
 dashboard and more like a **personal editorial journal**.
@@ -161,7 +170,7 @@ overloading the experience with unnecessary interface elements.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Project Structure
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Project Structure
 
 ```text
 readora-book-notes/
@@ -187,7 +196,7 @@ readora-book-notes/
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Data & API Integration
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Data & API Integration
 
 Readora combines locally stored journal data with information retrieved
 from the Open Library API.
@@ -216,7 +225,7 @@ database with a third-party REST API in a Node.js application.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Getting Started
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Getting Started
 
 ### Prerequisites
 
@@ -268,7 +277,7 @@ http://localhost:3000
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> What I Learned
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> What I Learned
 
 Building Readora brought several parts of full-stack development together
 in a single project.
@@ -288,31 +297,12 @@ The project helped me work with:
 - Organizing a full-stack Node.js project
 
 More importantly, it gave me an opportunity to build something around a
-real use case rather than treating each technology as an isolated exercise.
+real use case rather than treating each technology as an isolated exercise. 
+
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Behind Readora
-
-**Prerna Sharma**
-
-Readora began with a simple question:
-
-> *What if the books we finish could leave something behind?*
-
-What started as a full-stack development project became a small experiment
-in combining backend development, PostgreSQL, API integration, server-side
-rendering, and frontend design into something personal.
-
-The project is intentionally simple.
-
-It is not trying to be another large-scale book management platform.
-
-It is a small, focused space for keeping track of books that mattered.
-
----
-
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Future Direction
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Future Direction
 
 Readora can continue evolving as the reading journal grows.
 
@@ -333,20 +323,23 @@ an unnecessarily complex platform.
 
 ---
 
-## <img src="https://img.icons8.com/ios/20/8B5E3C/open-book.png" alt="book" /> Repository
 
-<p align="center">
+## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Behind Readora
 
-<strong>READORA</strong>
+**Prerna Sharma**
 
-<br>
+Readora began with a simple question:
 
-<em>books worth remembering.</em>
+> *What if the books we finish could leave something behind?*
 
-<br><br>
+What started as a full-stack development project became a small experiment
+in combining backend development, PostgreSQL, API integration, server-side
+rendering, and frontend design into something personal.
 
-<a href="https://github.com/prerna-sharma-only/readora-book-notes">
-  View the repository
-</a>
+The project is intentionally simple.
 
-</p>
+It is not trying to be another large-scale book management platform.
+
+It is a small, focused space for keeping track of books that mattered.
+
+---
