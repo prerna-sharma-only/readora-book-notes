@@ -50,7 +50,7 @@
 > *Some books end. Their ideas don't.*
 
 Readora is a personal reading journal for the books worth
-remembering — bringing together your reading history, ratings,
+remembering ~ bringing together your reading history, ratings,
 notes, and reflections in one quiet collection.
 
 
@@ -326,20 +326,34 @@ an unnecessarily complex platform.
 
 ## <img src="https://img.icons8.com/ios/20/7B2038/open-book.png" alt="book" /> Behind Readora
 
-**Prerna Sharma**
+<p><sub>The creator behind the project.</sub></p>
 
-Readora began with a simple question:
+<table>
 
-> *What if the books we finish could leave something behind?*
+<tr>
 
-What started as a full-stack development project became a small experiment
-in combining backend development, PostgreSQL, API integration, server-side
-rendering, and frontend design into something personal.
+<td>
 
-The project is intentionally simple.
+### Prerna Sharma 👩🏻‍💻
 
-It is not trying to be another large-scale book management platform.
+Full Stack Developer 
 
-It is a small, focused space for keeping track of books that mattered.
+Building clean, responsive and user-focused web applications while exploring modern backend technologies and REST APIs.
+
+<br>
+
+<a href="https://github.com/prerna-sharma-only">
+<img src="https://img.shields.io/badge/GitHub-7B2038?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/prerna-sharma-10425a360/">
+<img src="https://img.shields.io/badge/LinkedIn-7B2038?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+</td>
+
+</tr>
+
+</table>
 
 ---
