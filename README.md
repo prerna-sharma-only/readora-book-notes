@@ -30,7 +30,11 @@
 <a href="https://github.com/prerna-sharma-only/readora-book-notes">
 <img src="https://img.shields.io/badge/GitHub%20Repository-7B2038?style=for-the-badge&logo=github&logoColor=white"
     alt="GitHub Repository">
-</a>      
+</a>  
+<a href="https://readora-book-notes.onrender.com/">
+<img src="https://img.shields.io/badge/Live%20Link-7B2038?style=for-the-badge&logo=Project&logoColor=white"
+    alt="Project">
+</a> 
 
 
 
