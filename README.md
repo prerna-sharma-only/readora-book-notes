@@ -314,7 +314,6 @@ Some possible additions include:
 
 - Reading status
 - Favorite books
-- Search and filtering
 - Reading goals
 - Personal reading statistics
 - Improved book discovery
